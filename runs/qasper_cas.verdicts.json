@@ -1,0 +1,726 @@
+{
+ "accuracy": 0.7552,
+ "n": 143,
+ "n_decided": 143,
+ "n_correct": 108,
+ "n_undecided": 0,
+ "judge_model": "deepseek/deepseek-v4-flash",
+ "fallback_judge": "glm-5.2",
+ "verdicts": {
+  "0": {
+   "correct": true,
+   "reason": "The model answer accurately captures and elaborates on both papers' representations of hidden information, matching the golden answer's key points about SAOKE's symbolic predicates and the HMM-LSTM's statistical hidden state modeling.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "1": {
+   "correct": true,
+   "reason": "The model answer accurately covers all three performance benefits from the golden answer: uniform distributions for best generalization in formal language learning, pretrained embeddings outperforming random in Chinese NER, and clean speech teachers improving convergence and reducing WER with MMI ga",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "2": {
+   "correct": true,
+   "reason": "The model answer correctly includes all three effects from the golden answer (stability and convergence improvement but not generalization for hidden units, worker-invariant feature extraction for common/private Bi-LSTMs, and improved generalization and training efficiency for modular design), with ",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "3": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the over-translation/under-translation and coverage/cross-entropy issues for the Encoder-Decoder-Reconstructor, and the poor GloVe performance with sparse data and integration limitations of bag-of-words for EGEL, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "4": {
+   "correct": false,
+   "reason": "The model answer incorrectly specifies 'embeddings from Zhang et al., 2019' for MedHop instead of the correct 'BioWordVec' as stated in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "5": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all key architectural components from the golden answer (BiLSTM+A: embedding, bi-directional LSTMs, self-attention; STransE: entity vectors, two relation matrices, translation vector; Ranker-Reasoner: MatchLSTM with bi-directional GRUs and feed-forward networks)",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "6": {
+   "correct": false,
+   "reason": "The model answer fails to mention that the MDVC model uses a Bi-LSTM for temporal localization, as specified in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "7": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the same core operations (concatenation+FC for MDVC, bidirectional FiLM for txt2pi, concatenation for DOLORES) as the golden answer, with only additional correct details.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "8": {
+   "correct": true,
+   "reason": "The model answer correctly provides all four required numbers matching the golden answer exactly, with additional non-contradictory context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "9": {
+   "correct": false,
+   "reason": "The model answer does not mention the Moses Tokenizer for the Fake News Filipino study, as required by the golden answer, and instead lists BPE and Pandas.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "10": {
+   "correct": false,
+   "reason": "The model answer adds data augmentation and multitask learning as strategies, but the golden answer specifies discarding minority labels for the first study and macro-averaged MAE for the second study; the model answer omits these required parts.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "11": {
+   "correct": true,
+   "reason": "The model answer correctly describes data augmentation via back-translation and pre-training for the first study, and multitask learning with distant supervision for the second, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "12": {
+   "correct": true,
+   "reason": "The model answer matches the golden answer for all datasets: Couples Therapy (0.83M words, 10k unique), ROC (vocabulary ~38k), Dataset 1 (50k sarcastic + 50k non-sarcastic), and DSL 2017 (18k training samples per language), with extra correct context not contradicting.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "13": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all datasets (News Category Dataset for short-text classification, CTB6, SIGHAN 2005, and Weibo for word segmentation) and reports the performance outcomes (4.6% average improvement and 96.21% F-score on CTB6 with best accuracies on 5 out of 6 benchmarks), match",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "14": {
+   "correct": false,
+   "reason": "The model answer incorrectly states that Doc 4 uses no convolutional layers and that all modules are BLSTM-based, contradicting the golden answer which specifies a CNN block (LACE) for frame-wise interpreting in the modular structure for overlapped speech recognition.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "15": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the core architectural components and training strategies for FlowSeq, PRU, Deep LSTM, and QRNN as specified in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "16": {
+   "correct": true,
+   "reason": "The model answer accurately reports the 6.7% absolute P@1 gain for MMID, an 11.68 BLEU improvement (matching 11.7) for NIST Chinese-English, and an up to 9% F1 increase for DementiaBank augmentation, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "17": {
+   "correct": false,
+   "reason": "The model answer incorrectly states the dataset for the Japanese-English task as an online dictionary instead of the correct datasets COCO and STAIR.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "18": {
+   "correct": true,
+   "reason": "All three numeric values match: 49.2% (0.492), 4%, and 0.9783.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "19": {
+   "correct": false,
+   "reason": "The model answer incorrectly assigns the NYT50 ROUGE scores (49.47/30.11/41.63) to CNNDM, while the golden answer specifies CNNDM scores as 42.37/19.95/38.83 and NYT50 scores as 49.47/30.11/41.63.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "20": {
+   "correct": true,
+   "reason": "The model answer correctly describes spatial attention for VQA, context vector for visual storytelling, and bidirectional attention for open-domain QA, matching the golden answer's essential mechanisms.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "21": {
+   "correct": true,
+   "reason": "The model answer includes all key strategies from the golden answer (balanced yes/no and normalized metrics for TDIUC, concept precedence order for STEM-ECR, negative sampling for HAS-QA) and provides additional correct context, making it semantically equivalent.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "22": {
+   "correct": true,
+   "reason": "The model answer accurately covers all three strategies from the golden answer: zero-shot entity-linking for QUASP+ZERO, diagnostic analysis of performance drop on unseen entities for NER, and iterative adversarial data collection and retraining for dialogue safety.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "23": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three impacts from the golden answer: multi-turn context enables easier bypassing and shorter messages, social media genre lowers NER performance due to entity drift and diversity, and world tracking is a key difficulty whose resolution improves parser accur",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "24": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that one study uses eGeMAPS and the other uses INTERSPEECH 2010 Paralinguistic Challenge features (IS10), matching the golden answer exactly with additional correct context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "25": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that HireNet uses GRUs (including bidirectional GRUs) and AMIE uses Bi-LSTMs, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "26": {
+   "correct": true,
+   "reason": "The model answer correctly provides the numbers 3, 5, and 4 for TRAC, Airy Rooms, and VLSP respectively, matching the golden answer, and the additional entity-level detail for Airy Rooms is non-contradictory extra context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "27": {
+   "correct": true,
+   "reason": "All three parts are correctly addressed: non-English text translated via Google Translate, subword tokenization uses auxiliary labels X and Y, and the error type for capitalized words is No annotation.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "28": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the attention and bidirectional processing used in each study, matching the golden answer's key points about HN-SA's self-attention, ALCrowd's BiLSTMs and adversarial training, and BERT's bidirectional Transformer context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "29": {
+   "correct": false,
+   "reason": "The model answer correctly provides the loss functions for the clinical trial and sentiment analysis studies, but it omits the AdaDelta optimization algorithm for the machine reading comprehension study, which is required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "30": {
+   "correct": true,
+   "reason": "The model answer correctly identifies NMT-based generation as the method causing the most significant drop and the difference of 1.5 LAS points.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "31": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the decoding strategy as beam search and the beam-width value as 5, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "32": {
+   "correct": true,
+   "reason": "The model answer includes all the specific challenges from the golden answer (contextual effects, low coverage, incorrect clustering, cross-speaker matching, mismatch between training signals and ROUGE, redundancy) and provides additional correct context without contradicting the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "33": {
+   "correct": false,
+   "reason": "The model answer gives F1 scores of 0.498/0.390 for the Billion Word embedding on NER, while the golden answer requires 0.677.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "34": {
+   "correct": true,
+   "reason": "All four learning rates in the model answer match the golden answer exactly: 0.25, 0.001, 0.01, and 2e-5.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "35": {
+   "correct": true,
+   "reason": "The model correctly states the KGR10 corpus has 4,015,569,051 tokens and compares it to the discharge summaries' vocabulary of 26,454 unique tokens, matching the golden answer's information and essence.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "36": {
+   "correct": false,
+   "reason": "The model answer gives an approximate range (91.1–91.4) for EC1 total F1-score instead of the exact value 91.23 as stated in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "37": {
+   "correct": false,
+   "reason": "The model answer incorrectly identifies the gender bias study (0.35) as reporting the lowest value, while the golden answer correctly identifies the cross-lingual morphological tagging study (30%) as the lowest.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "38": {
+   "correct": true,
+   "reason": "The model answer identifies LSTM/BiLSTM as the common component, which matches the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "39": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the metric as F1 (or F1 score), matching the golden answer, and provides relevant supporting context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "40": {
+   "correct": false,
+   "reason": "The model answer incorrectly identifies the outcomes for Doc 4 (stating generative text instead of popularity ranking of rental listings) and Doc 5 (stating next-word prediction/embeddings instead of correct word to complete semantic analogies), thus failing to match the golden answer's specific cat",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "41": {
+   "correct": true,
+   "reason": "The model answer includes all resources listed in the golden answer (WordNet, Comlex, Nomlex, FrameNet, PropBank, VerbNet, OntoNotes, WikiText-103, British National Corpus, Twitter data, Airbnb listings, Italian Wikipedia, Italian Google News, anonymized chatbot data, GloVe, Word2Vec) and provides a",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "42": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the primary metrics and reports specific quantitative outcomes from both documents, matching the golden answer's required points.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "43": {
+   "correct": true,
+   "reason": "The model answer correctly defines both concepts as per the golden answer: back-transliteration converts Romanized Hindi to standard script, and back-translation uses a parser and generator to create pseudo-parallel training pairs.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "44": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that the first document involves transfer across forums within the same language and task, while the second involves cross-lingual and cross-genre transfer, matching the golden answer's core distinction.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "45": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both limitations from the golden answer: HAN encodes sentences in isolation, and linearized encoders lose the distinction between rows and entities.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "46": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that CAHAN uses a context vector from neighboring sentences for word-level attention and the hierarchical data-to-text model uses two-step attention (entities then records), matching the golden answer's core differences.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "47": {
+   "correct": true,
+   "reason": "The model answer provides all four required values exactly matching the golden answer (0.793, 58.6, 78.4, and 8), with only minor acceptable formatting differences like omitting the percent sign and adding extra context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "48": {
+   "correct": true,
+   "reason": "The model answer includes all the specific quantitative metrics from the golden answer: 15% error reduction, 93.48% accuracy for in-domain chunking, mean normalized information score of 0.441, and mean percent total agreement of 84.80% in the second round, with only minor numerical rounding differen",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "49": {
+   "correct": true,
+   "reason": "The model answer correctly reports the same peak metrics as the golden answer: AUROC up to 94% for Logistic Regression and mean accuracy 77.95% for the modified Naïve Bayesian classifier.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "50": {
+   "correct": false,
+   "reason": "The model answer omits the criterion that verbs are ignored from the test set in the word sense disambiguation study.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "51": {
+   "correct": true,
+   "reason": "The model answer includes all the datasets listed in the golden answer (TheGuardian.com, MS-COCO, VATEX, and TED talks/WIT3) and adds other correct datasets from the documents, which is acceptable extra context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "52": {
+   "correct": true,
+   "reason": "The model answer includes all four tools from the golden answer (Penelope semantic frame extractor, fairseq-py, OpenNMT-py, and KyTea) and additional explicitly mentioned tools, which is semantically correct and does not contradict the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "53": {
+   "correct": true,
+   "reason": "The model answer accurately reports all F1-scores and accuracy percentages specified in the golden answer, including the Intent and Entities F1-scores for Document 1, the accuracies for Document 2, and the temporal relation F1-scores for Document 3, with only minor acceptable wording differences.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "54": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the loss functions and optimization techniques for all three documents, matching the golden answer while providing additional valid context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "55": {
+   "correct": true,
+   "reason": "The model answer accurately describes the specific functions of all four components as stated in the golden answer, with additional correct details that do not contradict the required information.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "56": {
+   "correct": false,
+   "reason": "The model answer omits 'recall' as a metric for Document 1, which is explicitly required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "57": {
+   "correct": true,
+   "reason": "All five metrics match the golden answer exactly (0.724, 64%, 36.2, 84.11%, 88.8%), with extra context that does not alter correctness.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "58": {
+   "correct": true,
+   "reason": "The model answer provides all five numerical values exactly matching the golden answer (237,723, 2.7 million, 117,568, 47,028, and 10,336).",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "59": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the primary neural network architectures (2-layer GRU for chatbots, NNGLM and NNJM for GEC) and learning algorithms (Deep Reinforcement Learning/DQN for chatbots, supervised training with gradient descent and NCE for GEC) as specified in the golden answer, with ",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "60": {
+   "correct": true,
+   "reason": "The model answer correctly reports the same relative performance improvements as the golden answer: 21% for next sentence selection, 9.5% for missing relation type prediction, and 40% error reduction on WikiMovies.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "61": {
+   "correct": false,
+   "reason": "The model answer omits the English Google News dataset for the next sentence selection task, which the golden answer explicitly requires.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "62": {
+   "correct": false,
+   "reason": "The model answer omits the ReLU activation for the discriminative block in the question adaptation model, which is a required specific component per the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "63": {
+   "correct": true,
+   "reason": "The model answer correctly states the 94% and 86% FRR reductions for keyword spotting versus LSTM baseline, and reports the jNet test set EM (68.73) and F1 (77.39) improvements over baseline (68.00 and 77.36), matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "64": {
+   "correct": true,
+   "reason": "The model answer provides the same numerical values (40% and 179%) as the golden answer, which is semantically equivalent.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "65": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both required parts: the step 'Graph Comparison' and the technique 'anonymization', which matches the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "66": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the gated mechanism for filtering in the first paper, the LCF with CDM (and mentions CDW) for focusing in the second, and the deterministic rule-based conversion with language-specific post-edits in the third, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "67": {
+   "correct": false,
+   "reason": "The model answer for study 3 describes a CRF tagger as the baseline, whereas the golden answer specifies a simple lookup table (CSV) method, so it does not match.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "68": {
+   "correct": false,
+   "reason": "The model answer gives the number of claims as 9,999 (first half of the development set) rather than the required 19,998 total claims from the FEVER development set.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "69": {
+   "correct": true,
+   "reason": "All four numerical values in the model answer match the golden answer exactly: 88.54%, .958, 66.1%, and 3.65.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "70": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the 2D ConvNet for spoken language identification as achieving the highest test accuracy, consistent with the golden answer's 96.3% figure.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "71": {
+   "correct": false,
+   "reason": "The model answer incorrectly reports the 2D ConvNet accuracy as 95.4% instead of the golden answer's 96.3%.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "72": {
+   "correct": true,
+   "reason": "The model answer includes all specific models and metrics from the golden answer (16-topic STM, METEOR and smoothed BLEU, WiSeBE, fastText) and adds extra correct context without contradiction.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "73": {
+   "correct": true,
+   "reason": "The model answer correctly reports the 16-topic model, METEOR correlation of 0.36 ± 0.08, S1 predicting 27% more segments than S2, and inter-annotator agreement of 0.92, matching all key numbers from the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "74": {
+   "correct": true,
+   "reason": "The model answer correctly lists all datasets from the golden answer for each paper, with additional consistent details that do not contradict the required information.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "75": {
+   "correct": true,
+   "reason": "The model answer accurately captures both key findings: the 77.0% sum accuracy and review-centric model outperformance from Document 2, and the progressive translation in encoder layers/embeddings with shallow decoder layers performing significantly worse from Document 3, matching the golden answer'",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "76": {
+   "correct": true,
+   "reason": "The model answer accurately captures the clustering features from unlabeled corpora for the first document and the multi-stage NLI coarse-tuning plus multi-task learning on RACE for the second document, matching the golden answer's key points.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "77": {
+   "correct": true,
+   "reason": "The model answer correctly identifies five languages and four datasets, which matches the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "78": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the deficiencies and architectural solutions for both papers and provides supporting evidence from the results, aligning with the golden answer's key points.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "79": {
+   "correct": true,
+   "reason": "The model answer correctly states the vocabulary sizes (340,325 before, 41,906 after) and the comparison (WikiText-103 has 103 million words, monolingual Tamil corpus has 567,772 sentences), matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "80": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the No Peepholes (NP) LSTM variant and the embedding size of 400 and 1150 hidden activations per layer, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "81": {
+   "correct": true,
+   "reason": "The model answer correctly covers all required aspects: medication regimen extraction uses pretraining and shows robustness to ASR errors, reinforcement learning uses natural language for robustness, and aspect-based sentiment analysis uses domain-adapted BERT for improved performance, matching the ",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "82": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three models: Optimized NMT (System 8), Creative-GAN, and the feature sets 01234/234, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "83": {
+   "correct": true,
+   "reason": "The model answer correctly identifies NovoGrad, Holistic Regularisation, and feature set 234/01234, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "84": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the acronym IS10 and F1-score 91.68%, and correctly concludes that the NUS/ABUS success rate gap (3.4%) is numerically closer to the AV improvement (2.66%) than the sarcasm detection improvement (3.7%), matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "85": {
+   "correct": true,
+   "reason": "The model answer correctly identifies French and German as the two languages included in WIKIBIO but absent from MULTEXT-East Version 4.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "86": {
+   "correct": true,
+   "reason": "The model answer accurately captures that Fused Bifocal Attention attends to fields (macro) and values (micro) while geometric attention attends to spatial relationships (relative position and size) of objects, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "87": {
+   "correct": true,
+   "reason": "The model answer correctly reports the average Pearson correlation coefficient as 0.54, English NER F1 as 91.36, Spanish NER F1 as 84.16, and the crowdsourced task success rate as 9.66% compared to the lab-based 96%, matching all values in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "88": {
+   "correct": true,
+   "reason": "The model answer accurately describes how each document addresses data scarcity, domain expertise, and generalization, matching the golden answer's key points and adding consistent extra detail.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "89": {
+   "correct": false,
+   "reason": "The model answer does not mention the baseline SVM accuracy of 82.2% (instead giving 74.1%, 71.3%, 71.8%), so it fails to match the golden answer on that required metric.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "90": {
+   "correct": false,
+   "reason": "The model answer omits MTLD for lexical diversity comparison in the InScript study, which is a required metric from the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "91": {
+   "correct": false,
+   "reason": "The model answer incorrectly reports the best TIMIT phone classification accuracy as 76.3% instead of the correct 74.1% as per the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "92": {
+   "correct": false,
+   "reason": "The model answer omits the required sizes for the emotional speech datasets (approximately 12 hours from 10 speakers for IEMOCAP and 100 hours for AMI) and does not specify the 4,000 examples for the Chinese dialogue Task 1 dataset, which are explicitly mentioned in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "93": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all four optimization algorithms exactly as in the golden answer, and the additional detail about BERT experiments does not contradict the required answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "94": {
+   "correct": false,
+   "reason": "The model answer misses Accuracy for machine reading comprehension and Precision, Recall, F1, and MRR for relation similarity, as required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "95": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the same embedding sources (GloVe+DepecheMood for sentiment analysis, Google News for binomial ordering) and reports the matching performance improvements (0.745 vs 0.660 test score for sentiment, and 70–85% accuracy for binomial ordering) as the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "96": {
+   "correct": true,
+   "reason": "The model answer accurately captures both key differences: replacement of the entity with <company> in sentiment analysis and retention of proper nouns with the Proximity Principle in binomial ordering analysis, consistent with the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "97": {
+   "correct": true,
+   "reason": "The model answer correctly reports the JWSD variance as 3.00 and the ScRNN background backoff WER as 6.9%, matching the golden answer's key metrics and performance implications.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "98": {
+   "correct": true,
+   "reason": "The model answer correctly includes the accuracy of 75.0% for the BERT model under the 1-character 'all' attack and the F1 score of 0.51 for the DeepSpeech-finetune-prototypical+metric model, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "99": {
+   "correct": false,
+   "reason": "The model answer omits Document 1 entirely, which highlights challenges with input data (distinguishing censored from uncensored posts) and proposes mitigations (extracting linguistic features), so it does not cover all required parts.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "100": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the primary metrics (Accuracy 88.50%, WER 2.84%, IoU 50.09% / Consistency 0.849) and their best scores as specified in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "101": {
+   "correct": true,
+   "reason": "The model answer correctly states the SVM accuracy rates (97.2% and 94.05%) and the perplexity values (Transformer 72.66, GVT 19.71), matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "102": {
+   "correct": false,
+   "reason": "The model answer omits the Twitter dataset of 1.5 million conversations that appears in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "103": {
+   "correct": false,
+   "reason": "The model answer omits the interaction modes (Diversity only, Storyline only, Story only, All, Turn-taking) described in the golden answer for the second document.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "104": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three corpora: Parallel Bible Corpus, English Wikipedia, and BABEL corpus, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "105": {
+   "correct": false,
+   "reason": "The model answer does not match the golden answer for the psychiatric health records (discusses TF-IDF instead of removing surrounding context paragraphs) and citation intent classification (describes using markers as signal instead of removing them) studies, though it correctly covers the TLT-schoo",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "106": {
+   "correct": true,
+   "reason": "The model answer accurately reports all four quantitative metrics from the golden answer: 15% improvement for MWEs, 13.3% absolute F1 increase for scaffolds, BLEU 17.5 (equivalent to 17.53) for hierarchical encoding, and 35.9% WER for ASR.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "107": {
+   "correct": true,
+   "reason": "The model answer correctly states the counts of latent states (24 syntactic, 1000 semantic) and identifies the two speaker roles as Anchor and Punctual speakers, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "108": {
+   "correct": true,
+   "reason": "The model answer correctly identifies PPDB as the method with the highest average F1 and women as the speaker gender with significantly higher average Word Error Rate, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "109": {
+   "correct": true,
+   "reason": "All four subanswers match the golden answer: LRP relevance redistribution, EGL outperforming random, baseline using sentence length, and best sequence length of 100.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "110": {
+   "correct": true,
+   "reason": "The model answer correctly states the hidden layer size as 60, lists 18 propaganda techniques, describes EGL as measuring informativeness by the expected largest gradient length, and reports the validation accuracy as 82.9%, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "111": {
+   "correct": true,
+   "reason": "The model answer fully includes and correctly describes all the specific augmentations and modifications mentioned in the golden answer (GANs with discriminator, copy-marked pretraining, metadata conditioning, and log-probability augmentation for beam search), and the extra details do not contradict",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "112": {
+   "correct": false,
+   "reason": "The model answer omits the specific advantage of greedy beam search avoiding linear time cost in review generation and the precise reduction from 4 hours to 1 hour in human verification time for dataset curation, which are required parts of the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "113": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all four techniques: character-level embeddings with CNNs, token replacement for technical terms, Arabic letter normalization with repetition normalization, and Brown cluster ID prefixes.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "114": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all datasets from the golden answer (MiM, ConvAI2, TAC source/eval, WMT parallel data, tst2015/2016) with additional valid details.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "115": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the key approaches from both studies: word segmentation with semantic tokens, n-gram features, and cognitive concept graph for entity recommendation; and subword units (Morfessor) with BERT's masked language modeling and Transformer-XL's recurrence for Finnish l",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "116": {
+   "correct": false,
+   "reason": "The model answer does not explicitly report the attraction score improvement of 9.68% over the state-of-the-art summarization model for the third document as required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "117": {
+   "correct": false,
+   "reason": "The model answer for Document 1 incorrectly adds GloVe and Word2vec and omits Least Squares and Canonical Correlation Analysis, while the golden answer specifies those as the basis.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "118": {
+   "correct": false,
+   "reason": "The model answer gives the wrong value for the exhaustively verified accuracy (81.6% instead of 87.1%) and fails to provide the specific 2.1% margin over the human baseline for the AS Reader ensemble.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "119": {
+   "correct": true,
+   "reason": "The model answer includes all evaluation metrics specified in the golden answer for each study, and the extra details do not contradict the required information.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "120": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all primary algorithms/models: TextRank, BiLSTM-CRF, linear SVM, Wordfish, and TS-ASR with iterative maximization, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "121": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all primary data sources: KGR10 corpus (Polish word embeddings), the component corpora of the NLI-PT dataset (Portuguese NLI), Database of Parliamentary Speeches in Ireland (Irish speech), CSJ (Japanese speech), and Wikipedia documents for document structuring.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "122": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both Amazon Mechanical Turk (MTurk) and Shuguang Hospital Affiliated to Shanghai University of Traditional Chinese Medicine as the platforms/institutions for human-labeled data.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "123": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Masked Attention for Spatial Convolutions (MASC) and BiLSTM-CRF as the primary models/mechanisms, matching the golden answer exactly, with additional context that does not contradict the required answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "124": {
+   "correct": true,
+   "reason": "The model answer correctly reports the specific performance improvements: UAS 96.97 for dependency parsing, F1 0.36 / AUC 0.66 for Twitter stance detection, and 5% relative WER improvement for speech recognition, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "125": {
+   "correct": true,
+   "reason": "The model answer accurately describes the parsing model's global one-shot scoring, the stance detection's local n-gram features with no conversational context, and the speech recognition's fusion of conversational-context embeddings via gating, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "126": {
+   "correct": true,
+   "reason": "The model correctly computes 87.4 percentage points, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "127": {
+   "correct": true,
+   "reason": "The model answer correctly states that the English benchmark includes 2 more paradigms than the Persian corpus's judgment list, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "128": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the greatest value as 85.125%, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "129": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the SimLex999 score of 0.140 as the smallest among the five values, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "130": {
+   "correct": true,
+   "reason": "The model answer correctly describes the attention/contextualization mechanisms for the dialogue (hierarchical), image captioning (optional attention/initial state), and language generation (ELMo/Transformer) models, matching the golden answer's key points; the additional discussion of a non-neural ",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "131": {
+   "correct": true,
+   "reason": "The model answer correctly captures the key comparison: automatic metrics align poorly with human judgment in dialogue generation, while in image captioning, CIDEr correlates better than BLEU or METEOR.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "132": {
+   "correct": false,
+   "reason": "The model answer incorrectly states that the SlugBot study has no quantitative test-set evaluation, but the golden answer reports an average conversation length of 8 minutes and 17 seconds for that study.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "133": {
+   "correct": false,
+   "reason": "The model answer for Document 5 (SlugBot) omits the core hybrid NLG methodology combining pre-written templates and sentence selection that defines the primary proposed system.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "134": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all techniques from the golden answer (input-dependent control variates/self-critical baseline and gradient normalization for Document 2; empirical Gaussian priors as ellipsoid regularizer for Document 5) and provides additional accurate context without contradi",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "135": {
+   "correct": true,
+   "reason": "The model answer accurately covers all key transformation approaches from the golden answer (regex/MongoDB for Doc1, multimodal feature vectors for Doc3, Gaussian-masked directional Transformer with biaffine scorer for Doc4) and adds consistent detail without contradicting any required elements.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "136": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the five transcripts of classroom discussion, the modified GridWorld environment, and the Switchboard and LORELEI speech corpora as required by the golden answer, with extra context that does not contradict.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "137": {
+   "correct": false,
+   "reason": "Model answer incorrectly reports that multimodal translation has no specified number of annotators, while the golden answer states there are three annotators.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "138": {
+   "correct": true,
+   "reason": "The model answer correctly states that removing the master node deteriorates performance across all datasets in MPAD, and that removing the T2A gate causes a great decline in performance while removing the A2T gate results in only a small decline in BiSET, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "139": {
+   "correct": true,
+   "reason": "The model answer correctly identifies WiSeBE (Window-based Sentence Boundary Evaluation) as the metric defined in Document 1, used in boundary detection similar to Document 2, and distinct from Document 3's primary metric.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "140": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Mboshi as the endangered Bantu C25 language, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "141": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that Document 3 reports marginal gains and supports this with PCA analysis, matching the essential points of the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "142": {
+   "correct": true,
+   "reason": "The model answer correctly describes the difference in approaches (data/objective modification vs. visual fusion) and accurately identifies the explanation for limited visual success as low discriminative power of visual features due to low-dimensional subspaces and sparse attention.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  }
+ }
+}

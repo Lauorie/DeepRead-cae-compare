@@ -1,0 +1,991 @@
+{
+ "accuracy": 0.7806,
+ "n": 196,
+ "n_decided": 196,
+ "n_correct": 153,
+ "n_undecided": 0,
+ "judge_model": "deepseek/deepseek-v4-flash",
+ "fallback_judge": "glm-5.2",
+ "verdicts": {
+  "0": {
+   "correct": true,
+   "reason": "The model answer correctly describes the Psychology final paper penalty as 10 points immediately plus 10 every 24 hours and confirms the GIS final poster has no late penalties, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "1": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that the Psychology project involves mandatory group work to conduct empirical research validating a myth, and the GIS project is individual with partner exceptions, focusing on visualizing and analyzing spatial data, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "2": {
+   "correct": true,
+   "reason": "Model answer correctly states the 10% penalty per day for late assignments, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "3": {
+   "correct": true,
+   "reason": "The model answer correctly identifies 'Introduction to GIS' as the course and specifies 'at least 16 GB' as the minimum USB storage capacity, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "4": {
+   "correct": true,
+   "reason": "The model answer correctly states 35% for Ornithology and 20% for Operations Research, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "5": {
+   "correct": true,
+   "reason": "The model correctly sums 20% and 25% to 45%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "6": {
+   "correct": false,
+   "reason": "The model answer omits the specific locations (Morrill Science II Room 131 for the first course and Morrill III 212 for the second course) which are required by the question.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "7": {
+   "correct": false,
+   "reason": "The model answer provides different due dates for Course 1 (initial draft around Oct 26 instead of Nov 4) and incorrectly includes a final exam component as part of Course 2's Final Project, contradicting the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "8": {
+   "correct": true,
+   "reason": "The model answer correctly identifies LINGUIST 101 as having the midterm on October 24 and KIN 270's Lecture Exam 2 on November 8 covering skin through nerve and neuromuscular toxins, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "9": {
+   "correct": true,
+   "reason": "The model answer correctly identifies written documentation for LINGUIST 101 homework and TA notification for discussion sections, and for KIN 270, documented illness and instructor notification for labs and immediate notification for exams, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "10": {
+   "correct": true,
+   "reason": "The model answer correctly provides the required values: project at 40% of final grade, engagement at 35 points, and participation at 20%, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "11": {
+   "correct": true,
+   "reason": "The model answer accurately describes the ITS mechanism (private peer evaluations), the Epidemiology consequence (zero and report to Academic Honesty Office), and the Chemistry iClicker rules (prohibition on using another's clicker or bringing multiple), and it provides a valid comparison that align",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "12": {
+   "correct": false,
+   "reason": "The model answer is missing the ENG 204 penalty component about disqualification from receiving extra credit, which is a required part of the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "13": {
+   "correct": true,
+   "reason": "The model answer accurately covers all exam formats, weightings, and question types as described in the golden answer, adding consistent detail without contradiction.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "14": {
+   "correct": false,
+   "reason": "The model answer identifies Document 4 but fails to name the specific course 'MSCI 790 – Section 009' as required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "15": {
+   "correct": true,
+   "reason": "The model answer correctly identifies EDUC821: Advanced Validity Theory and Test Validation, matching the golden answer exactly, and provides additional relevant context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "16": {
+   "correct": true,
+   "reason": "The model answer accurately captures all key points from the golden answer: the late penalty details for Operations Research, the up to 20-point deduction for late work and unauthorized mobile phone use in Asian Americans, and the zero deduction policy in Human Genome Analysis, with additional conte",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "17": {
+   "correct": true,
+   "reason": "The model answer correctly states the minimum 93% for all courses and accurately describes the final assessment structures for each course, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "18": {
+   "correct": true,
+   "reason": "The model answer correctly identifies ChatGPT as the prohibited AI tool and Chegg and CourseHero as the prohibited third-party sites, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "19": {
+   "correct": true,
+   "reason": "The model answer correctly states the 'A' grade range as 93–100 and the maximum absences without penalty as 4, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "20": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the weights (50% for the project starting by the fifth week in the Environmental Microbiology course, 30% for the final exam in the Elementary Differential Equations course) and calculates the difference as 20 percentage points, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "21": {
+   "correct": false,
+   "reason": "The model answer claims the final exam location is not predetermined, but the golden answer specifies 'Totman Phys. Ed. Bldg. Gym'.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "22": {
+   "correct": false,
+   "reason": "The model answer incorrectly states that Kinesiology has unlimited retakes, while the golden answer specifies that the lowest Lecture quiz grade is dropped and the highest 10 of 11 Online lab quiz grades are averaged.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "23": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the evaluation methods and states that both Chemistry and Kinesiology have a 10% weight for participation, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "24": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the same four courses and their respective late homework policies as the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "25": {
+   "correct": true,
+   "reason": "The model answer correctly identifies EME 6651 and NUTRITION 130 as defining 'A' at 93% or higher, and CHEM 111 and MATH 331 at 90% or higher, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "26": {
+   "correct": true,
+   "reason": "The model answer provides the correct office hours (4–5 pm EST every Monday) and the correct consequence (grade dropped by a letter grade), matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "27": {
+   "correct": true,
+   "reason": "The model answer correctly states 100 points and 3 posts, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "28": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Bloomberg Tax (BNA) and R, matching the golden answer's required parts.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "29": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the credential as 'Certificate in Tax Research' and the exam week as 'Week 10', matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "30": {
+   "correct": false,
+   "reason": "The model answer incorrectly states that no two courses share the exact same meeting days and time slot, while the golden answer identifies SCH-MGMT 609 and BIOCHEM 320 with the specific time slot Tuesdays and Thursdays from 8:30 am to 9:45 am.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "31": {
+   "correct": true,
+   "reason": "The model answer includes all required materials from the golden answer and adds consistent extra context without error.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "32": {
+   "correct": true,
+   "reason": "The model answer correctly states the total examination weight percentages for all four courses, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "33": {
+   "correct": false,
+   "reason": "The model answer identifies the second course as 'Doc 3 course' rather than the 'intelligent tutoring course' specified in the golden answer, so the course names do not semantically match.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "34": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both courses with deadlines and the specific 48-hour and noon Sunday deadlines, matching the golden answer's requirements.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "35": {
+   "correct": true,
+   "reason": "The model answer accurately captures the Reform Paper penalty of five points per calendar day and the Extra Credit not being accepted in Bias in the American Legal System, and for the Introduction to Asian American Literature it correctly states the one-week deadline and the general policy of not ac",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "36": {
+   "correct": true,
+   "reason": "The model answer accurately states the consequences for both courses (failing grade and further penalties for Bias in American Legal System; automatic zero and failing participation grade for Introduction to Asian American Literature) and correctly identifies MLA as the required citation style.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "37": {
+   "correct": false,
+   "reason": "The model answer omits COMPSCI 466 and Solid State Analysis (BCH8016) from the list of courses with exactly 50% weight to Homework or Presentations, and incorrectly states that COMPSCI 466 does not assign exactly 50%.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "38": {
+   "correct": false,
+   "reason": "The model answer states Reimer has no match, but the golden answer includes 'Solid State Analysis' as a course listing readings by Reimer, so the model answer is incomplete.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "39": {
+   "correct": true,
+   "reason": "The model correctly identifies ISE 4100 as the course and ARENA as the required lab software, matching the golden answer's essential information.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "40": {
+   "correct": true,
+   "reason": "The model answer correctly states the 10% daily penalty for the privacy course, 15% for statistics, and no late submissions for stochastic modeling, matching the golden answer semantically with extra accurate context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "41": {
+   "correct": false,
+   "reason": "The model answer incorrectly specifies the PLTL extra credit requirement as attending at least eight sessions, whereas the golden answer states it is for attendance of all sessions.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "42": {
+   "correct": true,
+   "reason": "The model answer correctly provides 110 points for the lab, ~16.7% (equivalent to ~17%), 35 points for iClicker, and Tuesday for homework solution posting.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "43": {
+   "correct": true,
+   "reason": "The model answer correctly specifies the required attendance dates for Astronomy, the penalty for unexcused absences in English, and how attendance factors into the Biology grade, matching the golden answer with additional valid context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "44": {
+   "correct": true,
+   "reason": "The model answer correctly states the minimum percentages for an 'A' (93% for Human Genome Analysis, 92.50% for Astronomy) and identifies the Final Project as the largest grade component in the English course at 30%.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "45": {
+   "correct": true,
+   "reason": "The model answer correctly computes the combined percentage weight as 70%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "46": {
+   "correct": true,
+   "reason": "The model correctly identifies the weights (30% and 45%) and computes the difference as 15 percentage points, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "47": {
+   "correct": false,
+   "reason": "The model answer omits the Incomplete grade option for severe medical or personal problems mentioned in the golden answer for the Differential Equations course, making it incomplete.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "48": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Math 331 covering sections 3.3 and 3.4 and states the delivery method for 'Raster Spatial Analysis (local functions)' in GEO 468 as 'in-class practice', matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "49": {
+   "correct": false,
+   "reason": "The model answer identifies a different course (Asian American literature/studies) as not providing a grading scale, whereas the golden answer specifies ENG 204.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "50": {
+   "correct": true,
+   "reason": "The model answer correctly lists all authors for each course as per the golden answer, and correctly indicates that the author for PUBHLTH 490Z is not specified.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "51": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the course as LEGAL 297BL (Bias in the American Legal System) and matches the attendance and extra credit policies from the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "52": {
+   "correct": false,
+   "reason": "The model answer identifies the course only by doc_id=3 and a generic description, not by the specific course code 'ENG 204 (Introduction to Asian American Literature)' as required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "53": {
+   "correct": true,
+   "reason": "The model answer correctly identifies 94% as the minimum percentage for an 'A' in the course with the highest standard, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "54": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Cancer Biology with a combined exam percentage of 55%, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "55": {
+   "correct": true,
+   "reason": "The model answer correctly identifies GEO 468/668 as the course with a one-quarter grade deduction for 24–72 hours late submissions, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "56": {
+   "correct": true,
+   "reason": "The model answer correctly identifies PSYCH 209H (Myths and Truths in Psychology) as the course requiring an APA-formatted final term project of at least 25 pages, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "57": {
+   "correct": false,
+   "reason": "The model answer incorrectly states that MIE 380 does not specify permitted materials, whereas the golden answer explicitly allows an assigned text, smart sheet, pencil, and calculator.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "58": {
+   "correct": false,
+   "reason": "The model answer incorrectly states that only MIE 380 has a penalty within the first 24 hours, but the golden answer also includes Biology 544 with a 50% reduction.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "59": {
+   "correct": true,
+   "reason": "The model answer correctly states all four examination policies: written format for Game Theory, standard calculator for Epidemiology, open book for Accounting, and the consequence of an alternate test form for late arrival in Nutrition, matching the golden answer with appropriate extra detail.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "60": {
+   "correct": true,
+   "reason": "The model answer correctly covers all required parts from the golden answer, with additional accurate context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "61": {
+   "correct": true,
+   "reason": "The model answer provides the exact ISBN and the correct FEM learning outcome from the golden answer, with appropriate extra context that does not change correctness.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "62": {
+   "correct": true,
+   "reason": "The model answer correctly provides all the required dates and percentage weights from the golden answer, matching the exam dates (October 12 and November 2) and weights (35% and 20%) as well as the other course's graded components (Homework 50% and Final Presentation 50%).",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "63": {
+   "correct": true,
+   "reason": "The model answer correctly states that the minimum is 94% for the Teaching Mathematics in Elementary School 2 course and that this is higher than the 93% required in the other two courses, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "64": {
+   "correct": true,
+   "reason": "The model answer identifies the same two courses as the golden answer, with matching course names and relevant details.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "65": {
+   "correct": true,
+   "reason": "The model answer includes all explicitly required items from the golden answer (textbook and oral presentations for Marine Microbiome; Moodle, iClicker Cloud/remote, and Discord for Introductory Biology) and adds extra correct context without contradiction.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "66": {
+   "correct": true,
+   "reason": "The model answer correctly provides both disability service phone numbers and accurately describes the academic dishonesty outcomes/principles for each course, matching the golden answer's content.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "67": {
+   "correct": true,
+   "reason": "The model answer correctly describes the attendance and recording policies for both courses, matching the golden answer's key points: Legal course attendance is optional with recordings for missed lectures, while Chemistry course requires attendance and recordings are a supplement for illness/COVID.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "68": {
+   "correct": true,
+   "reason": "The model answer correctly states that the Legal course requires 94-100% for an A and drops the two lowest reading quiz grades, while the Chemistry course requires 90-100% for an A and drops the five lowest iClicker scores, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "69": {
+   "correct": true,
+   "reason": "The model answer correctly states the minimum percentage for a 'C' as 73–76% and accurately describes the late submission penalty for the Research Project as 10 points initially and 10 points every 24 hours, and for Statistics homework as no make-up or extension, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "70": {
+   "correct": true,
+   "reason": "The model answer correctly states the number of dropped quizzes and the documentation requirements, matching the golden answer with additional consistent detail.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "71": {
+   "correct": true,
+   "reason": "The model answer accurately describes the 10-point deduction per 24 hours for late projects, the revocation of access and bonus points for three unexcused no-shows in Psychology, and the non-acceptance of late homework in Stochastic Modeling, matching the golden answer's key points.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "72": {
+   "correct": true,
+   "reason": "The model answer correctly states the maximum increase of 3.0 percentage points and the final exam weight of 25%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "73": {
+   "correct": true,
+   "reason": "The model answer correctly identifies EME 6651 and ECE 4670 as the courses that require proprietary software and have no required textbook, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "74": {
+   "correct": false,
+   "reason": "The model answer only identifies SCH-MGMT 652 but omits SOC 795E-01, which is also listed in the golden answer as having a 25% assessment component.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "75": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both courses: the public health course with the two-day grace period and 10% daily penalty (Epidemiology in Public Health) and EDUC 623: Big Data, Education, and Society, matching the golden answer semantically.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "76": {
+   "correct": true,
+   "reason": "The model answer correctly lists the three academic integrity codes (Cornell, UMass, Carolinian Creed) and states that written consent of the instructor is required for distribution, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "77": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Biology 582 as the course with the final assignment about building a hopeful monster, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "78": {
+   "correct": false,
+   "reason": "The model answer does not explicitly identify the course as 'Math 233', instead describing it vaguely, whereas the golden answer requires the specific course name.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "79": {
+   "correct": false,
+   "reason": "The model answer incorrectly lists Asian Americans in Media and Popular Culture and omits Educational Psychology 796, which is required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "80": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the same three courses (MATH 233, Honors 391AH, Educational Psychology 796) as the golden answer, despite an initial miscount.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "81": {
+   "correct": true,
+   "reason": "The model answer correctly matches all grading components and percentages from the golden answer, including the presence of a midterm exam and absence of final exams for both courses.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "82": {
+   "correct": false,
+   "reason": "The model answer omits Pascal and C from the list of environments in the Social Simulation course's Further Reading sections, which are required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "83": {
+   "correct": false,
+   "reason": "The model answer incorrectly omits CEE 549 as providing a URL, while the golden answer specifies that CEE 549 does provide a URL (http://www.umass.edu/dean_students/codeofconduct/acadhonesty).",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "84": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three courses from the golden answer (COMPSCI 466 with 0.8, Epidemiology in Public Health with 93, and CHEM 111 with 90%) and matches the required minimums exactly, with additional context that does not contradict the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "85": {
+   "correct": false,
+   "reason": "The model answer incorrectly states that all three conditions must be met for full credit in Sport Management 461-01, while the golden answer indicates that any one of the three conditions suffices.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "86": {
+   "correct": true,
+   "reason": "Model answer correctly identifies EDUC821 and accurately compares the specific sanction range in Sport Management 461-01 with the vague statement in RES-ECON 213, including permissible extra detail.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "87": {
+   "correct": false,
+   "reason": "The model answer does not provide the 45% for the GIS laboratory component as stated in the golden answer, instead claiming it is unspecified.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "88": {
+   "correct": true,
+   "reason": "The model answer correctly covers all four points: electronic-free zone, participation-based iClicker points, face must be seen for GIS course, and no statute of limitations on academic dishonesty, with extra correct context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "89": {
+   "correct": false,
+   "reason": "The model answer incorrectly describes PHYSICS 606 as addressing exam absences instead of homework extensions as stated in the golden answer, and it omits the requirement in Educational Psychology 796 to notify the instructor via email prior to class for absences.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "90": {
+   "correct": false,
+   "reason": "The model answer omits LINGUIST 101 and Introduction to Game Theory, which the golden answer includes as courses that explicitly allow or encourage collaboration with specific restrictions.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "91": {
+   "correct": false,
+   "reason": "The model answer does not explicitly name the second course as 'privacy issues on the Internet' as required by the golden answer, instead referencing it vaguely as a syllabus with COVID Policies FAQ.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "92": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the course and states the requirement that the student must take the mid-term exam.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "93": {
+   "correct": false,
+   "reason": "The model answer identifies a different set of courses (ECE 4670 and a Fall 2022 seminar) instead of ECE 4670 and MSCI 790 as specified in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "94": {
+   "correct": true,
+   "reason": "The model answer states three weeks for CHEM 122H, which matches the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "95": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the total credit value as 6 credits and the maximum page limit as 15 pages, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "96": {
+   "correct": true,
+   "reason": "The model answer correctly calculates the combined weight as 70%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "97": {
+   "correct": true,
+   "reason": "The model answer correctly identifies ISE 4100 as the earlier exam on December 14th and states its weight as 25%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "98": {
+   "correct": true,
+   "reason": "The model answer correctly states the combined weight of KIN 270 quizzes as 20% and the ISE 4100 quiz weight as 15%, and accurately notes that KIN 270's total is 5 percentage points higher.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "99": {
+   "correct": false,
+   "reason": "The model answer identifies a different course (STAT course) than the golden answer (MSCI 790), so it does not match the required answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "100": {
+   "correct": true,
+   "reason": "The model answer correctly identifies EDUC821 as the course with the highest minimum 'A' score of 94, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "101": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the highest weighted component in Federal Budgeting as 'Overall class participation' at 40% and accurately compares it to the specified components in the other courses, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "102": {
+   "correct": true,
+   "reason": "The model answer correctly states the 15% penalty for the first 24 hours in Operations Research, the 50% maximum credit for 8+ days late in Student Teaching, the absence of a late penalty in Chemistry, and the drop of at least one letter grade per day in Federal Budgeting, matching the golden answer",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "103": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Autism Spectrum Disorder (PSYCH 397D) as the course, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "104": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the same course (SOC 795E-01) and confirms all three criteria: no exam, 25% final project, and flexible replication/extension project.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "105": {
+   "correct": true,
+   "reason": "The model answer correctly lists the three courses (MKTG 497G, CE-ENGIN 597J, PSYCH 397D) and provides the exact same basis for ethical conduct ('ethical standards established in educational psychology and Learning Sciences fields') as the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "106": {
+   "correct": false,
+   "reason": "The model answer incorrectly claims that only one course (CE-ENGIN 597J) has a 60% project weight, omitting Ed Psych 796, which the golden answer explicitly includes as the second course.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "107": {
+   "correct": false,
+   "reason": "The model answer inaccurately describes Accounting 371's late assignment policy as having no explicit penalty and allowing one missed homework, whereas the golden answer states it does not accept late assignments at all.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "108": {
+   "correct": false,
+   "reason": "The model answer incorrectly states that Accounting 371 has no team collaboration, whereas the golden answer specifies that students may work in teams of up to 4 on the income tax return.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "109": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the Ornithology component as Laboratory (35%) and the total combined weight of the two tied components in Tax Research as 50%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "110": {
+   "correct": true,
+   "reason": "The model answer correctly states that the Tax Research course gives full credit for submission, and that the Ornithology course imposes a 50% grade reduction for late submission, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "111": {
+   "correct": true,
+   "reason": "The model answer correctly provides the two required percentages (40% and 30%) matching the golden answer, with extra contextual detail that does not affect correctness.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "112": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the course requiring a packet purchase as the intelligent tutoring course and the course mandating Gill and Prum's 4th edition as Biology 544, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "113": {
+   "correct": true,
+   "reason": "All required values match: max 2 pages for assignments, 10-15 and 15-30 page ranges for Philosophy, and November 3 at 11:59 pm for Food Chemistry.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "114": {
+   "correct": true,
+   "reason": "The model answer matches the golden answer exactly in all four required parts: 5 minutes, 30 minutes to half the class, 48 hours, and December 8th at 11:59 pm.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "115": {
+   "correct": false,
+   "reason": "Model answer misses the specific penalty for unexcused absences in the intelligent tutoring systems course (missing more than two classes results in a letter grade drop), which is required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "116": {
+   "correct": true,
+   "reason": "The model answer accurately includes all prerequisites, required textbooks, and office locations for each course as specified in the golden answer, with extra correct details that do not contradict.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "117": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the course as SOC 795E-01 – Modeling Emergence: Social Simulation and states the submissions are due by Noon on Sunday, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "118": {
+   "correct": true,
+   "reason": "The model answer correctly states that the maximum number of additional classmates allowed is three, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "119": {
+   "correct": true,
+   "reason": "The model answer correctly states both policies: using private evaluations for group work in the first course and prohibiting unauthorized help/collaboration on exams in the second course, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "120": {
+   "correct": true,
+   "reason": "The model answer correctly states project requirements (build adaptive educational system) and weight (40%) for first course, and lab materials (American Optical Safety Glasses #484A and Student Lab Notebook) and weight (20%) for second course.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "121": {
+   "correct": true,
+   "reason": "The model answer correctly calculates 30% + 45% = 75%, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "122": {
+   "correct": false,
+   "reason": "The model answer correctly states the daily late penalty percentage (10%) but fails to identify the course with a two-day grace period as 'Epidemiology in Public Health', instead referencing an institution and doc_id, which does not match the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "123": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the same three courses (ASTRON 101, Biology 582, RES-ECON 213) as having explicit score-dropping policies, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "124": {
+   "correct": false,
+   "reason": "The model answer incorrectly claims only RES-ECON 213 requires an iClicker, while the golden answer specifies both Biology 582 and RES-ECON 213.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "125": {
+   "correct": true,
+   "reason": "The model answer correctly identifies MIE 380 as the course with the highest minimum percentage for an 'A' (93%) and the largest percentage deduction for work submitted within the first 24 hours late (15%), matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "126": {
+   "correct": true,
+   "reason": "The model answer correctly identifies ASTRON 101 and MIE 380 as the courses with 25% final exam weight and gives the combined Excels and Reports weight as 65%.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "127": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the same platforms and purposes as the golden answer for all three courses (Carmen/ARENA for ISE 4100, Moodle for PHYSICS 606, and Moodle/WebAssign for Stat 111), with extra acceptable context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "128": {
+   "correct": true,
+   "reason": "The model answer accurately captures all policies from the golden answer: no late homework for ISE 4100 and Stat 111, PHYSICS 606's 10% per day penalty up to 5 days, and exam make-up requirements for PHYSICS 606 (1 week or 24 hours) and Stat 111 (1 week, medical exception), including correct extra d",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "129": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the same two courses (MIE 380 and SOC 795E) as requiring a specific textbook, matching the golden answer; the omission of the section number '-01' is a minor formatting difference and does not affect correctness.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "130": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the same two courses (Music Education and SOC 795E-01) that allocate 75% of the final grade to a single evaluation category, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "131": {
+   "correct": true,
+   "reason": "The model answer includes all required elements from the golden answer: weekly log with three questions and an attempt to answer one, class presentation with handout lasting 30 minutes to half the class, homework due Thursdays at beginning of class, and no final exam in Structural Stability, with ad",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "132": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all the required readings, distribution method, prerequisites, and text requirement, with extra context that does not contradict the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "133": {
+   "correct": true,
+   "reason": "The model answer correctly provides all four required values: 8%, 3.0% (or 3.0 points equivalent), No, and Calculus: Early Transcendentals, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "134": {
+   "correct": true,
+   "reason": "The model answer lists all five make-up exam circumstances and all four academic dishonesty behaviors exactly as in the golden answer, with additional correct context that does not alter the required facts.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "135": {
+   "correct": true,
+   "reason": "The model answer accurately matches all key points from the golden answer: exam dropped for biology with valid excuse, zero grade for management unexcused absence, and the differing notification timeframes (as soon as possible vs. within first two weeks).",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "136": {
+   "correct": true,
+   "reason": "The model answer matches all key points: application (TopHat ≈ Top Hat Pro), quality-based grading, 75% minimum, and old clicker versions not working appropriately.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "137": {
+   "correct": true,
+   "reason": "The model correctly identifies the course (doc_id=4) with a 40% final project and correctly states it is higher than both the Math 331 final exam (30%) and Chem 315 reports (30%), matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "138": {
+   "correct": true,
+   "reason": "The model answer correctly identifies WileyPLUS for Math 331, Moodle for Sociology 795E reflections, Gradescope for Chemistry 315, and Collab for the Privacy course, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "139": {
+   "correct": true,
+   "reason": "The model answer correctly identifies MATH 331 as the course that prohibits calculators during exams, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "140": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Physics 132 as the course with the cost estimate, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "141": {
+   "correct": false,
+   "reason": "The model answer incorrectly identifies MKTG 497G, but the golden answer states SOC 795E-01 allocates 75% to participation, which is higher.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "142": {
+   "correct": true,
+   "reason": "The model answer correctly identifies CHEM 122H (24 hours) and the course on privacy issues on the Internet (12 hours) as providing grace periods, and correctly states that CHEM 122H offers the longer duration, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "143": {
+   "correct": true,
+   "reason": "The model answer correctly states a 20% late penalty and confirms the other course gives zero credit, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "144": {
+   "correct": true,
+   "reason": "The model answer correctly states the subject line requirement ('ENG 204') and the final exam weight (25%), matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "145": {
+   "correct": true,
+   "reason": "The model answer correctly calculates the total percentage as 21%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "146": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the Learning Resource Center as the extra help resource and states that 1% of the Biology course grade comes from the only required purchase, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "147": {
+   "correct": true,
+   "reason": "The model answer correctly states 15% for KIN 270 and specifies labs 4 and 5 for ECE 4670, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "148": {
+   "correct": true,
+   "reason": "The model answer states the core policy that discussion and collaboration are permitted and encouraged, matching the golden answer, and adds extra valid context without contradicting it.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "149": {
+   "correct": false,
+   "reason": "Model answer fails to identify the specific course 'Solid State Analysis (BCH8016)' for the third part, instead giving a vague reference.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "150": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Lab 3 (Fracture mechanics) for fracture toughness, the lecture topic on vitamins and minerals for bone health, and the instruments XPS, SEM, TEM, and XAS from the Solid State Analysis course, matching all parts of the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "151": {
+   "correct": true,
+   "reason": "The model answer correctly identifies FINANCE 408 and Human Genome Analysis (BIOLOGY 497G/697G) as the courses that mandate R, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "152": {
+   "correct": true,
+   "reason": "The model answer correctly identifies 'EDUC821: Advanced Validity Theory and Test Validation' as the course with an 'A' threshold of 94, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "153": {
+   "correct": true,
+   "reason": "The model answer correctly identifies RES-ECON 213 with 65% as the highest percentage, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "154": {
+   "correct": true,
+   "reason": "The model answer correctly identifies BIOCHEM 320 and RES-ECON 213 as the two courses requiring iClicker, and states that forum posts in BIOCHEM 320 are 20% of the final grade, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "155": {
+   "correct": true,
+   "reason": "The model answer correctly lists all four courses with their A- and F cutoffs matching the golden answer, and correctly notes that SOC 795E does not provide a detailed scale.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "156": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all courses that require a specific textbook or coursepack and those that do not, matching the golden answer's information with only additional non-contradictory context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "157": {
+   "correct": true,
+   "reason": "The model answer correctly calculates 20% + 80% - 40% = 60%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "158": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the penalty as five points per calendar day, which matches the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "159": {
+   "correct": true,
+   "reason": "The model answer correctly identifies ArcGIS Pro as the software suite, specifies MS Windows as the OS requirement for Spring 2023, and states at least 16 GB storage for the introductory course, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "160": {
+   "correct": true,
+   "reason": "The model answer correctly states that the introductory course does not require mandatory in-person attendance and uses pre/post-tests and weekly surveys for participation, while the Spring 2023 course requires attendance and deducts participation points if the instructor has never seen the student'",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "161": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Biology 544, Ornithology, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "162": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Introductory Biology BIOL 151, matching the golden answer; the additional semester detail is extra context and does not affect correctness.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "163": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the required understanding (how oscine singing behavior develops) and the two data models (vector and raster), matching the golden answer exactly with only additional non-contradictory context.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "164": {
+   "correct": true,
+   "reason": "The model answer matches all the required percentages from the golden answer: 15% for Epidemiology, 25% for Statistics, 30% for Mathematics, 30% total for Psychology exams, and 50% each for Presentations and Reports in Solid State Analysis.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "165": {
+   "correct": true,
+   "reason": "The model answer correctly states the late penalty for Epidemiology (10% per day after two-day grace), Psychology (10% per day), Mathematics (no late homework accepted), and that neither Statistics nor Solid State Analysis provide a specific late policy.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "166": {
+   "correct": true,
+   "reason": "The model answer correctly lists all the minimum percentage scores (93.000%, 93.00%, 93%, 93%, and 94%) and identifies Advanced Validity Theory as requiring the highest score, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "167": {
+   "correct": true,
+   "reason": "The model answer correctly provides the same titles and authors for all four courses as the golden answer, with only minor additional details that do not affect semantic equivalence.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "168": {
+   "correct": true,
+   "reason": "The model answer correctly states all four required elements: late homework is not accepted, a note from the Office of the Dean of Students is required for non-medical emergencies, the Project Proposal is worth 20%, and assignments in other classes and research studies are explicitly listed as not c",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "169": {
+   "correct": false,
+   "reason": "The model answer does not provide 'Risks and Challenges' as the title of the sub-project due November 15; it describes it as a third sub-project without a distinct standalone title, which does not match the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "170": {
+   "correct": true,
+   "reason": "The model answer correctly identifies General Chemistry I (CHEM 111) as the course with a cumulative final exam, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "171": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Biology 544 (Ornithology) as the course that applies the 75% penalty for submissions more than 24 hours late, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "172": {
+   "correct": true,
+   "reason": "All four values match: 115 points, 10%, four extensions, and 24-hour grace period.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "173": {
+   "correct": true,
+   "reason": "The model answer matches all required parts of the golden answer: device is iClicker 2 (equivalent to i>clicker2), sharing is not permitted, cell phones must be turned off, and exam materials are scientific calculator and 2 pencils with erasers.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "174": {
+   "correct": false,
+   "reason": "The model answer incorrectly describes the Educational Psychology assignment as having word limits for a weekly summary instead of the 8-page limit for the Capstone Project as specified in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "175": {
+   "correct": false,
+   "reason": "The model answer incorrectly states Midterm Exam 2 for Social Entrepreneurship is on Wednesday, May 3, whereas the golden answer specifies Monday, May 3.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "176": {
+   "correct": true,
+   "reason": "The model answer correctly states that the drop-in hours are on Wednesdays.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "177": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the late submission penalty as 10% and the minimum percentage for an 'A' grade as 94%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "178": {
+   "correct": false,
+   "reason": "The model answer gives an approximate date range ('about two weeks') instead of the specific end date August 4th as required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "179": {
+   "correct": false,
+   "reason": "The model answer only covers the Individual Income Taxes course and omits the Social Entrepreneurship course's allowance of up to 3 missed weekly discussion posts, which is required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "180": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the total examination weights as 40% in Social Entrepreneurship and 45% in Individual Income Taxes, matching the golden answer exactly.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "181": {
+   "correct": true,
+   "reason": "The model answer correctly identifies PHYSICS 606: Classical Electrodynamics as the course that assigns an 'A' to a score of 92.0, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "182": {
+   "correct": true,
+   "reason": "The MODEL ANSWER correctly identifies the same course as the GOLDEN ANSWER, with only an additional subtitle that does not change the meaning.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "183": {
+   "correct": true,
+   "reason": "The model answer correctly identifies PHYSICS 606 as the course with 'not mandatory but highly recommended' attendance and accurately compares the other three courses' policies, matching the golden answer's content.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "184": {
+   "correct": true,
+   "reason": "The model answer correctly provides the presentation dates as February 28 and March 7, and states that both the final presentation and the weekly assignments are worth 30%, matching the golden answer's comparison that the weights are equal.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "185": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the assignment due February 18 and accurately states the penalties for both the Federal Budgeting course (at least one letter grade drop) and the Music Education seminar (maximum 75% credit), matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "186": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Individual Income Taxes as the course requiring a minimum score of 94% for an 'A' grade, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "187": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the course as Individual Income Taxes (Accounting 371) and states the combined weight of midterm and final exams for Epidemiology in Public Health as 30%, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "188": {
+   "correct": true,
+   "reason": "The model answer accurately restates the policies from the golden answer: unlimited attempts and best score counted for both Chemistry and Economics.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "189": {
+   "correct": true,
+   "reason": "The model answer accurately captures the key difference that Economics reweights missed exams to the final while Chemistry offers make-up exams, consistent with the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "190": {
+   "correct": false,
+   "reason": "The model answer omits the Privacy course's requirement for masking during in-person office hours, which is a specific policy mentioned in the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "191": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that Stat 111, CHEM 122H, and the Privacy course use multi-component grading with specific weights for exams/quizzes, while Game Theory uses a single written exam without such component weights, matching the golden answer's key distinction.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "192": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the course as SPP 697 PM, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "193": {
+   "correct": true,
+   "reason": "The model answer correctly identifies MATH 331 as the course, matching the golden answer exactly, and the additional context does not contradict it.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "194": {
+   "correct": true,
+   "reason": "The model identifies the correct daily penalties (10% and 15%) and computes the difference as 5 percentage points, matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "195": {
+   "correct": false,
+   "reason": "The model answer incorrectly excludes courses without a final exam (weight 0%), leading to a difference of 5 percentage points instead of the correct 30 percentage points.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  }
+ }
+}

@@ -1,0 +1,982 @@
+[
+ {
+  "item_idx": 0,
+  "question": "What is the difference in late submission penalties for the final paper in the Psychology course and the final poster in the GIS course?",
+  "answer": "The Psychology final paper incurs a 20-point deduction (10 points immediately plus 10 for every 24 hours) for being one day late, while the GIS final poster has no late penalties."
+ },
+ {
+  "item_idx": 1,
+  "question": "How does the collaborative approach and specific research objective differ between the major term projects in the Psychology and GIS courses?",
+  "answer": "The Psychology course requires group work to conduct empirical research and validate a myth, whereas the GIS course assigns an independent research project (though partners are permitted) focused on visualizing and analyzing spatial data."
+ },
+ {
+  "item_idx": 2,
+  "question": "In the course that features a guest lecture by Natasha Zhang Foutz on September 29th, what is the specific percentage penalty applied per day for late assignments?",
+  "answer": "10%"
+ },
+ {
+  "item_idx": 3,
+  "question": "Which course holds a Poster Conference on a Reading Day in December, and what is the minimum storage capacity in GB required for a USB drive used in that course?",
+  "answer": "Introduction to GIS; 16 GB"
+ },
+ {
+  "item_idx": 4,
+  "question": "What is the percentage weight of the course component that focuses on field identification of birds by sight and sound in the Ornithology course, and what is the percentage weight of the assignments designated 'M-P' in the Operations Research course schedule?",
+  "answer": "35% and 20%"
+ },
+ {
+  "item_idx": 5,
+  "question": "What is the sum of the percentage weights for the non-cumulative assessment during the final exam period in the Ornithology course and the Final Exam in the Operations Research course?",
+  "answer": "45%"
+ },
+ {
+  "item_idx": 6,
+  "question": "What are the scheduled dates, locations, and formats of the midterm exams for both courses, and what are the specific consequences for submitting work late in each?",
+  "answer": "In the first course, the midterm is an in-class exam on October 24 held in Morrill Science (II), Room 131, and late assignments lose 20% if submitted at the beginning of the next class. In the second course, the practical exam occurs during the lab session the week of October 13/14 in Morrill III 212, and there are no late penalties for assignments."
+ },
+ {
+  "item_idx": 7,
+  "question": "What are the specific stages, percentage weights, and due dates for the major writing or research projects in the two courses, and what format must be used for submission?",
+  "answer": "The first course has a Writing Project worth 15% with stages due on November 4 (initial draft), November 9 (peer review), and November 22 (final draft), all submitted via Moodle. The second course has a Final Project worth 35% consisting of a methodological outline due November 22 and a final poster presented on December 13, which must be uploaded in PDF format to Moodle."
+ },
+ {
+  "item_idx": 8,
+  "question": "Considering the exam schedules for both courses, which class holds a midterm on October 24, and what specific content is covered by the exam in the other course that is scheduled closest to this date?",
+  "answer": "LINGUIST 101 holds the midterm on October 24. The exam in KIN 270 scheduled closest to this date is Lecture exam 2 on November 8, which covers skin through nerve and neuromuscular toxins."
+ },
+ {
+  "item_idx": 9,
+  "question": "According to the course policies, what specific documentation or notification is required to avoid penalties for missing assignments or classes due to serious illness in both LINGUIST 101 and KIN 270?",
+  "answer": "In LINGUIST 101, serious illness requires written documentation for homework exceptions, while discussion sections only require notifying the TA. In KIN 270, students must inform the lab instructor for lab absences to avoid grade deduction, and for exams, the instructor must be notified immediately."
+ },
+ {
+  "item_idx": 10,
+  "question": "What percentage of the final grade in the Intelligent Tutoring Systems course is allocated to the project, and what is the total point value for the engagement component in the General Chemistry course compared to the percentage weight of the participation component in the Epidemiology course?",
+  "answer": "In the Intelligent Tutoring Systems course, the project is worth 40% of the final grade. In the General Chemistry course, the engagement component (Iclicker) is worth 35 points, whereas the participation component in the Epidemiology course is worth 20%."
+ },
+ {
+  "item_idx": 11,
+  "question": "What specific mechanism is employed to address free riding in group work for the Intelligent Tutoring Systems course, and how do the consequences for academic dishonesty involving copied material in the Epidemiology course compare to the rules regarding iClicker use in the General Chemistry course?",
+  "answer": "The Intelligent Tutoring Systems course uses private evaluations from group members to allocate responsibility for effort to prevent free riding. In the Epidemiology course, assignments with copied material receive a zero grade and a report to the Academic Honesty Office, while the General Chemistry course policy prohibits using someone else's iClicker or bringing more than one."
+ },
+ {
+  "item_idx": 12,
+  "question": "What are the specific penalties for submitting reading notes late in Biology 544, missing more than two classes in the Intelligent Tutoring course, turning in assignments late in MKTG 497G, and having five or more unexcused absences in ENG 204?",
+  "answer": "In Biology 544, reading notes submitted up to 24 hours late receive a 50% grade reduction, and those submitted more than 24 hours late receive a 75% reduction. In the Intelligent Tutoring course, missing more than two classes results in the final grade being dropped by a letter grade. In MKTG 497G, late assignments incur a 10% penalty for every 24-hour period after the deadline. In ENG 204, five or more unexcused absences result in a failing course grade and disqualification from receiving extra credit."
+ },
+ {
+  "item_idx": 13,
+  "question": "Based on the provided syllabi, what are the distinct formats, weighting, and question types for the exams in the Intelligent Tutoring course, MKTG 497G, Biology 544, and MATH 331?",
+  "answer": "In the Intelligent Tutoring course, exams may include multiple choice, short answer, short essay, analysis, and programming questions. MKTG 497G features take-home exams comprising 10 multiple-choice questions, 2 short-answer questions, and 1 essay question, with each exam worth 80 points. Biology 544 includes three timed, open-book exams that primarily consist of open-format 'thought questions' requiring concept integration. MATH 331 has a midterm and a final exam, each weighted at 30% of the grade, where calculators are not allowed."
+ },
+ {
+  "item_idx": 14,
+  "question": "Among the four courses described in the documents, which one assigns the highest percentage weight to its final project or paper component?",
+  "answer": "MSCI 790 – Section 009"
+ },
+ {
+  "item_idx": 15,
+  "question": "Which of the four courses specifies that its required textbook is available for free access via a direct URL provided in the syllabus?",
+  "answer": "EDUC821: Advanced Validity Theory and Test Validation"
+ },
+ {
+  "item_idx": 16,
+  "question": "What are the specific consequences for late submissions of assignments in the Operations Research and Asian Americans courses, how does this compare to the policy in the Human Genome Analysis course, and what is the penalty for unauthorized electronic device use in the Asian Americans course?",
+  "answer": "In Human Genome Analysis, no points are deducted for late assignments; in Operations Research, a 15% penalty applies within the first 24 hours with an additional 5% daily thereafter; in Asian Americans, late assignments incur a penalty of up to 20 points, and unauthorized mobile phone use results in a deduction of up to 20 points."
+ },
+ {
+  "item_idx": 17,
+  "question": "What is the minimum percentage required to receive an 'A' grade across all three courses, and how do the final assessment structures differ regarding the presence of a final exam versus a presentation or project?",
+  "answer": "The minimum score for an 'A' grade is 93% in all three courses. The Human Genome Analysis course has no final exam, using presentations in the final slot instead; the Operations Research course has a final exam worth 25%; and the Asian Americans course has a final project and presentation worth 40 points."
+ },
+ {
+  "item_idx": 18,
+  "question": "According to the academic honesty policies, which specific artificial intelligence tool is explicitly prohibited in the Tax Research course, and which two third-party websites are cited as prohibited for sharing course materials in the Biochemistry course?",
+  "answer": "Artificial intelligence tools like ChatGPT; Chegg and CourseHero"
+ },
+ {
+  "item_idx": 19,
+  "question": "What is the specific point range required to earn an 'A' grade in the Tax Research course, and what is the maximum number of absences allowed without penalty in the Biochemistry course's attendance policy?",
+  "answer": "93 - 100; 4"
+ },
+ {
+  "item_idx": 20,
+  "question": "Comparing the course that uses the textbook 'Environmental Microbiology – from genomes to biogeochemistry' and the course that uses 'Elementary Differential Equations', how many percentage points higher is the weight of the final grade component that starts by the fifth week of the former course compared to the weight of the final exam in the latter course?",
+  "answer": "20 percentage points"
+ },
+ {
+  "item_idx": 21,
+  "question": "For the course using the textbook by Boyce, DiPrima, and Meade, what is the location of the final exam, and for the course where non-presenting students must submit questions, what are the days and times of the class meetings?",
+  "answer": "Totman Phys. Ed. Bldg. Gym; Tuesday & Thursday 4:05 – 5:20 PM"
+ },
+ {
+  "item_idx": 22,
+  "question": "What are the specific policies regarding grade drops or multiple attempts for quizzes in the Kinesiology, Legal Studies, Journalism, and Chemistry lab courses?",
+  "answer": "In Chemistry, no specific drop or retake policy is mentioned for quizzes. In Kinesiology, the lowest Lecture quiz grade is dropped, and the highest 10 of 11 Online lab quiz grades are averaged. In Legal Studies, the lowest 2 Reading Quiz grades are dropped. In Journalism, students have two attempts (averaged) and the 2 lowest Weekly Quiz scores are dropped."
+ },
+ {
+  "item_idx": 23,
+  "question": "What are the specific methods used to evaluate participation in the Chemistry lab, Journalism, and Kinesiology courses, and how does the weight of the participation grade in the Chemistry lab compare to the Kinesiology course?",
+  "answer": "Chemistry evaluates participation via Self-Evaluation (75%) and Catme peer evaluations (25%), while Journalism uses self-evaluation surveys at the end of each class and Kinesiology bases participation points on team completion of in-lab activities. The participation grade in Chemistry is weighted at 10%, which is the same weight as the Lab preparation and participation grade in Kinesiology."
+ },
+ {
+  "item_idx": 24,
+  "question": "Which course allows online homework to be submitted for full credit until the day of the final exam, which course imposes a 10% deduction per day late, which course only accepts late work in special circumstances, and which course grants four deadline extensions for full credit?",
+  "answer": "MATH 331 allows WileyPLUS homework for full credit until the final exam; NUTRITION 130 imposes a 10% deduction per day; EME 6651 accepts late work only in special circumstances; and CHEM 111 grants four deadline extensions for full credit."
+ },
+ {
+  "item_idx": 25,
+  "question": "Which two courses define an 'A' grade as beginning at 93% or higher, and which two courses define an 'A' grade as beginning at 90% or higher?",
+  "answer": "EME 6651 and NUTRITION 130 define an 'A' grade as beginning at 93% or higher, while CHEM 111 and MATH 331 define an 'A' grade as beginning at 90% or higher."
+ },
+ {
+  "item_idx": 26,
+  "question": "What are the specific weekly office hours for the instructor who studies the mineralogies of asteroids, and what is the consequence of missing more than two classes in the course located in OH 218?",
+  "answer": "4-5 pm (EST) every Monday; grade will be dropped by a letter grade"
+ },
+ {
+  "item_idx": 27,
+  "question": "In the course where daily observations are required to start on July 24th, what is the maximum number of points awarded if a student makes significant preparations, and in the other course, how many total posts are required regarding the readings before the class session?",
+  "answer": "100 points; 3 posts"
+ },
+ {
+  "item_idx": 28,
+  "question": "What are the names of the online tax research platform used in the Federal Tax Research course and the programming language used for data analysis in the Financial Technology course?",
+  "answer": "Bloomberg Tax (BNA) and R"
+ },
+ {
+  "item_idx": 29,
+  "question": "In the Federal Tax Research course, completing a specific case results in a credential issued by BNA Tax, while the Financial Technology course includes an individual exam. What is the name of the credential and during which week is the in-class exam scheduled?",
+  "answer": "Certificate in Tax Research and Week 10"
+ },
+ {
+  "item_idx": 30,
+  "question": "Considering the class schedules provided, which two courses share the exact same meeting days and time slot, and what is that specific time slot?",
+  "answer": "SCH-MGMT 609 and BIOCHEM 320; Tuesdays and Thursdays from 8:30 am to 9:45 am"
+ },
+ {
+  "item_idx": 31,
+  "question": "What are the required textbooks, materials, or resources for RES-ECON 213, Educational Psychology 796, ECE 4670, PHYSICS 606, and LEGAL297BL?",
+  "answer": "RES-ECON 213: Applied Statistics in Business & Economics (7th ed) and iClicker2; Educational Psychology 796: Readings and videos listed in the Class Schedule (e.g., works by Sawyer, Reiser & Tabak, etc.); ECE 4670: None (lecture notes provided); PHYSICS 606: J.D. Jackson (2nd or 3rd ed) or Andrew Zangwill (1st ed); LEGAL297BL: No textbook (readings on Moodle)."
+ },
+ {
+  "item_idx": 32,
+  "question": "What is the total percentage weight allocated to examinations (midterms, finals, or prelims) in RES-ECON 213, ECE 4670, PHYSICS 606, and LEGAL297BL?",
+  "answer": "RES-ECON 213: 65% (30% Final, 20% Highest Midterm, 15% Lowest Midterm); ECE 4670: 35% (Prelims); PHYSICS 606: 60% (30% Midterm One, 30% Midterm Two); LEGAL297BL: 60% (30% Midterm, 30% Final)."
+ },
+ {
+  "item_idx": 33,
+  "question": "Which two courses allocate exactly 40% of the final grade to a single assessment component, and what are those components?",
+  "answer": "Math 651 allocates 40% to Homework Assignments, and the intelligent tutoring course allocates 40% to the Project."
+ },
+ {
+  "item_idx": 34,
+  "question": "Which courses have specific submission deadlines for reading responses or reflections, and what are those deadlines?",
+  "answer": "The intelligent tutoring course requires reading responses within 48 hours, and SOC 795E-01 requires reflections by noon on Sunday."
+ },
+ {
+  "item_idx": 35,
+  "question": "How do the penalties for late submissions of the Reform Paper and the Extra Credit assignment in the Bias in the American Legal System course differ, and what are the timeframe and general late policy for Extra Credit in the Introduction to Asian American Literature course?",
+  "answer": "In the Bias in the American Legal System course, late Reform Papers are penalized five points per calendar day, while late Extra Credit assignments are not accepted. In the Introduction to Asian American Literature course, Extra Credit reports must be submitted no later than one week after the event, and late assignments are generally not accepted."
+ },
+ {
+  "item_idx": 36,
+  "question": "What are the specific consequences for academic dishonesty or plagiarism in both courses, and which citation style is mandated for the Introduction to Asian American Literature course?",
+  "answer": "In the Bias in the American Legal System course, academic dishonesty results in a failing grade for the class and further penalties, and lack of knowledge about citation is not an excuse. In the Introduction to Asian American Literature course, plagiarism results in a minimum of an automatic zero on the assignment and a failing participation grade, and MLA style is required for citations."
+ },
+ {
+  "item_idx": 37,
+  "question": "Which of the courses assign a weight of exactly 50% to either Homework or Presentations in the final grade calculation?",
+  "answer": "CEE 549, COMPSCI 466, and Solid State Analysis (BCH8016)"
+ },
+ {
+  "item_idx": 38,
+  "question": "Which courses list specific readings or textbooks authored by Fudenberg & Tirole, Reimer, or Zamith?",
+  "answer": "Introduction to Game Theory, Solid State Analysis, and International Journalism"
+ },
+ {
+  "item_idx": 39,
+  "question": "Which instructor holds office hours on Mondays from 4:30 to 5:30 PM, and what is the specific software required for the lab component of the course they teach?",
+  "answer": "The instructor of ISE 4100 holds office hours on Mondays from 4:30 to 5:30 PM, and the specific software required for the lab component of their course is ARENA."
+ },
+ {
+  "item_idx": 40,
+  "question": "What is the daily late submission penalty for the course covering privacy issues on the Internet, and how does this compare to the late assignment policies of the other two courses described in the documents?",
+  "answer": "The daily late submission penalty for the Internet privacy course is 10%, whereas the Statistics course has a 15% daily penalty and the Stochastic Modeling course does not accept late assignments at all."
+ },
+ {
+  "item_idx": 41,
+  "question": "What are the location and time for the CEE 549 instructor's office hours, where can CHEM 111 students access free chemistry tutoring, what does the PLTL program offer in CHEM 111, and when are the CEE 549 lectures scheduled?",
+  "answer": "234A Marston Hall on Tuesday and Thursday 1pm-2pm; Learning Resource Center (LRC); 10 points extra credit for attendance of all sessions; Lectures, TT 2:30pm-3:45pm."
+ },
+ {
+  "item_idx": 42,
+  "question": "How many points is the laboratory worth in CHEM 111, what percentage of the overall course grade does the lab constitute, how many points are allocated to Iclicker engagement, and on what day of the week are CEE 549 homework solutions posted?",
+  "answer": "110 points; ~17%; 35 points; Tuesday afternoon."
+ },
+ {
+  "item_idx": 43,
+  "question": "What specific dates are designated for required attendance in the Astronomy course, what is the penalty for additional unexcused absences in the English course after the first two, and how does the Biology course factor attendance into the final grade?",
+  "answer": "The Astronomy course requires attendance between July 24th and August 4th for daily observations. In the English course, the final grade is lowered for every additional unexcused absence after the first two. The Biology course uses attendance and participation to boost a student's grade if they are within 1% of the next highest grade."
+ },
+ {
+  "item_idx": 44,
+  "question": "What is the minimum percentage required for an 'A' grade in the Human Genome Analysis course compared to the Astronomy course, and which specific assignment component in the English course accounts for the largest portion of the final grade?",
+  "answer": "The minimum percentage for an 'A' is 93% in the Human Genome Analysis course and 92.50% in the Astronomy course. In the English course, the Final Project accounts for the largest portion of the final grade at 30%."
+ },
+ {
+  "item_idx": 45,
+  "question": "What is the combined percentage weight of the project component for the course that requires students to build an adaptive educational system using AI techniques and the course that includes research readings on multicore support?",
+  "answer": "70%"
+ },
+ {
+  "item_idx": 46,
+  "question": "What is the difference in percentage points between the weight of the 'Reading Report & Class Participation' category in the course where students must submit a reading response within 48 hours and the combined weight of the Midterm and Final exams in the course covering systems software design and implementation?",
+  "answer": "15 percentage points"
+ },
+ {
+  "item_idx": 47,
+  "question": "What is the weight of the final assessment in both the Differential Equations and GIS courses, and what is the specific consequence for missing the final project in the GIS course compared to the make-up policy for the final exam in the Differential Equations course?",
+  "answer": "Both the Final Exam in Math 331 and the Final project in GEO 468 are weighted at 30%. Missing the final project in GEO 468 results in an automatic F for the course, whereas Math 331 allows make-up exams only for university-approved reasons with documentation, or an Incomplete grade for severe medical or personal problems."
+ },
+ {
+  "item_idx": 48,
+  "question": "During the week of March 20, 2023, immediately following spring break, which course covers sections 3.3 and 3.4, and what is the specific delivery method for the 'Raster Spatial Analysis (local functions)' topic in the other course?",
+  "answer": "Math 331 covers sections 3.3 and 3.4. The delivery method for the 'Raster Spatial Analysis (local functions)' topic in GEO 468 is 'in-class practice'."
+ },
+ {
+  "item_idx": 49,
+  "question": "What are the minimum percentage scores required to achieve an A grade in the courses that explicitly provide a grading scale, and which course does not?",
+  "answer": "CHEM 122H and PUBHLTH 490Z require a minimum of 90%; Biology 582 and RESEC 213 require a minimum of 93%; ENG 204 does not provide a specific grading scale."
+ },
+ {
+  "item_idx": 50,
+  "question": "Who are the authors of the required textbooks for ENG 204, CHEM 122H, Biology 582, RESEC 213, and PUBHLTH 490Z?",
+  "answer": "The authors are Carlos Bulosan, John Okada, Maxine Hong Kingston, Thi Bui, Ocean Vuong, and Franny Choi for ENG 204; William R. Robinson for CHEM 122H; Carroll SB, Grenier JK, and Weatherbee SD for Biology 582; David P. Doane and Lori E. Seward for RESEC 213; and the author is not specified for PUBHLTH 490Z."
+ },
+ {
+  "item_idx": 51,
+  "question": "Which course explicitly states that lecture attendance is \"not required\" and offers an extra credit opportunity worth up to 1 point on the final grade, whereas the Music Education course requires 100% attendance for seminar meetings?",
+  "answer": "LEGAL297BL (Bias in the American Legal System)"
+ },
+ {
+  "item_idx": 52,
+  "question": "Which course requires students to purchase specific texts such as \"America Is in the Heart\" and \"The Woman Warrior,\" while the Music Education course states that \"no purchase of texts is required\" and posts all readings on Moodle?",
+  "answer": "ENG 204 (Introduction to Asian American Literature)"
+ },
+ {
+  "item_idx": 53,
+  "question": "Based on the grading scales provided in the documents, what is the minimum percentage required to achieve an 'A' grade in the course that sets the highest standard for this grade?",
+  "answer": "94%"
+ },
+ {
+  "item_idx": 54,
+  "question": "Considering the evaluation components across all documents, which course allocates the greatest percentage of the final grade to exams (excluding quizzes, projects, and other assessments), and what is that combined percentage?",
+  "answer": "Cancer Biology (55%)"
+ },
+ {
+  "item_idx": 55,
+  "question": "Comparing the specific late submission penalties for major assignments, which course applies a deduction of exactly one-quarter of the assignment's grade for submissions made between 24 and 72 hours late?",
+  "answer": "GEO 468/668 (Spring 2023 UMass Department of Geosciences)"
+ },
+ {
+  "item_idx": 56,
+  "question": "Which course requires the final term project to be formatted according to the APA guideline and be at least 25 pages in length?",
+  "answer": "PSYCH 209H (Myths and Truths in Psychology)"
+ },
+ {
+  "item_idx": 57,
+  "question": "What are the specific formats or permitted materials for the final assessments in all provided courses?",
+  "answer": "Introduction to GIS uses a take-home format delivered via Moodle; Biology 544 uses open-book exams; MIE 380 allows an assigned text, smart sheet, pencil, and calculator; and CE-ENGIN 597J requires a presentation in lieu of a final exam."
+ },
+ {
+  "item_idx": 58,
+  "question": "Which courses specify a penalty for late submissions within the first 24 hours, and what are those penalties?",
+  "answer": "Biology 544 imposes a 50% reduction, and MIE 380 imposes a 15% penalty."
+ },
+ {
+  "item_idx": 59,
+  "question": "Regarding examination policies across the syllabi, what type of format is used for the Game Theory exam, what specific tool is permitted for use during the Epidemiology exams, what is the exam policy regarding books in the Accounting course, and what specific consequence applies to students arriving late to an exam in the Nutrition course?",
+  "answer": "The Game Theory exam uses a written format; Epidemiology exams permit a standard calculator; Accounting exams are open book; and students arriving late to an exam in Nutrition may be given an alternate test form."
+ },
+ {
+  "item_idx": 60,
+  "question": "What are the specific deliverables for the group project in the Nutrition course, what is the objective of the project in the Intelligent Tutoring course, what is the specific task for the Tax Return Problem in the Accounting course, and what percentage of the final grade is assigned to Problem Sets in the Epidemiology course?",
+  "answer": "The Nutrition project requires a PPT presentation (30-45 slides) and an essay (~3 page limit); the Intelligent Tutoring project aims to build an adaptive educational system; the Accounting Tax Return Problem involves preparing an actual income tax return on IRS forms; and Epidemiology Problem Sets account for 30% of the grade."
+ },
+ {
+  "item_idx": 61,
+  "question": "What is the ISBN of the required textbook for the course that mandates a grade of \"C\" or better in Molecular and Cellular Biology prerequisites, and what is the specific learning outcome regarding FEM in the course where no text is required?",
+  "answer": "9780815342205; Use FEM to calculate stability phenomena"
+ },
+ {
+  "item_idx": 62,
+  "question": "For the class that meets on Tuesdays and Thursdays from 1:00 to 2:15 pm, what are the dates and percentage weights of its two exams, and what are the two graded components and their weights for the other course which explicitly states there is no final exam?",
+  "answer": "Tuesday, October 12 (35%) and Tuesday, November 2 (20%); Homework (50%) and Final Presentation (50%)"
+ },
+ {
+  "item_idx": 63,
+  "question": "What is the minimum percentage score required to achieve an 'A' in the Teaching Mathematics in Elementary School 2 course, and is this threshold higher or lower than the one used in the Myths and Truths in Psychology and Operations Research II courses?",
+  "answer": "The minimum is 94%, which is higher than the 93% required in both the Myths and Truths in Psychology and Operations Research II courses."
+ },
+ {
+  "item_idx": 64,
+  "question": "Which two courses include a mandatory peer evaluation or contributions sheet as a component of the grading for a group project?",
+  "answer": "Teaching Mathematics in Elementary School 2 and Myths and Truths in Psychology"
+ },
+ {
+  "item_idx": 65,
+  "question": "What specific textbook, digital platforms, and hardware devices are explicitly required for readings, participation, or assessments in the provided courses?",
+  "answer": "The Marine Microbiome course requires the textbook 'Environmental Microbiology – from genomes to biogeochemistry' (2016). The Introductory Biology course requires Moodle, iClicker Cloud (or remote), and Discord. Additionally, the Marine Microbiome course requires students to give oral presentations."
+ },
+ {
+  "item_idx": 66,
+  "question": "What are the contact phone numbers listed for disability services and the described outcomes or principles for academic dishonesty in each course?",
+  "answer": "For disability services, the contact numbers are 803-777-6142 for the Marine Microbiome course and 413-545-0892 for Introductory Biology. Regarding academic dishonesty, Introductory Biology states violations earn a 0 for the assignment or referral to the Dean, while the Marine Microbiome course emphasizes following the Carolinian Creed to practice personal and academic integrity and respect the rights of others."
+ },
+ {
+  "item_idx": 67,
+  "question": "How do the policies regarding lecture attendance and the availability of lecture recordings differ between the two courses?",
+  "answer": "In the Legal course, attendance is not required and students are responsible for materials posted on Moodle, including Echo360 recordings for missed lectures, whereas in the Chemistry course, students must attend in-person classes and recordings are only a supplement for illness or COVID-19 issues."
+ },
+ {
+  "item_idx": 68,
+  "question": "How do the grading scales and policies for dropping lowest assessment scores compare between the two courses?",
+  "answer": "In the Legal course, an A grade requires 94-100% and the two lowest reading quiz grades are dropped, while in the Chemistry course, an A grade requires 90-100% and the five lowest iClicker scores are dropped."
+ },
+ {
+  "item_idx": 69,
+  "question": "What is the minimum percentage range for a 'C' grade in the Psychology course, and how does the late submission penalty for the Research Project differ from the late submission policy for homework in the Statistics course?",
+  "answer": "The minimum percentage range for a 'C' is 73–76%. The Research Project deducts 10 points initially and an additional 10 points every 24 hours for late submissions, whereas the Statistics course offers no make-up or extension for homework."
+ },
+ {
+  "item_idx": 70,
+  "question": "How does the number of dropped quiz grades in the Statistics course compare to the Psychology course, and what is the specific documentation requirement for a medical make-up exam in Statistics versus the documentation required for excused absences in Psychology?",
+  "answer": "The Statistics course drops the lowest two quiz grades, while the Psychology course drops only the lowest one. For a medical make-up exam, Statistics requires a medical professional's statement including their phone number, whereas Psychology requires formal, written documentation for excused absences."
+ },
+ {
+  "item_idx": 71,
+  "question": "In the Psychology course, what are the specific penalties for submitting a research project assignment late and for accumulating three unexcused no-shows in SONA experiments, and how do these policies contrast with the late homework policy in the Stochastic Modeling course?",
+  "answer": "The Psychology course deducts 10 points on a 100-point scale per 24 hours for late projects and revokes access to further experiments and bonus points for three unexcused no-shows, whereas the Stochastic Modeling course does not accept late homework assignments."
+ },
+ {
+  "item_idx": 72,
+  "question": "What is the maximum percentage point increase a student can earn from SONA credits in the Psychology course, and what is the percentage weight of the final exam in the Stochastic Modeling course?",
+  "answer": "The maximum increase is 3.0 percentage points, and the final exam is worth 25%."
+ },
+ {
+  "item_idx": 73,
+  "question": "Which courses require the use of specific proprietary software for assignments but explicitly state that there is no required textbook?",
+  "answer": "EME 6651 (Learning Analytics Concepts) and ECE 4670 (Digital Communication System Design)"
+ },
+ {
+  "item_idx": 74,
+  "question": "Which courses have specific assessment components that contribute exactly 25% to the final grade?",
+  "answer": "SOC 795E-01 (Modeling Emergence) and SCH-MGMT 652 (Federal Tax Research)"
+ },
+ {
+  "item_idx": 75,
+  "question": "Which course specifies a two-day grace period for assignments before applying a 10% daily penalty while refusing late quiz submissions, and which course states that late hand-ins of a primary assignment will receive zero credit unless due to instructor error or extreme circumstances?",
+  "answer": "Epidemiology in Public Health and EDUC 623: Big Data, Education, and Society"
+ },
+ {
+  "item_idx": 76,
+  "question": "What are the three specific academic integrity codes or creeds cited in the documents, and what specific permission is required for the distribution of materials in the course referencing the Carolinian Creed?",
+  "answer": "Cornell University Code of Academic Integrity, University of Massachusetts Academic Honesty Policy, and the Carolinian Creed; written consent of the instructor is required"
+ },
+ {
+  "item_idx": 77,
+  "question": "Which course includes a final assignment where students are tasked with building a hypothetical animal described as a \"hopeful monster\"?",
+  "answer": "Biology 582"
+ },
+ {
+  "item_idx": 78,
+  "question": "In which course are students permitted to request an automatic extension for homework assignments that incurs a specific percentage penalty on the unsubmitted portion, and what is that percentage?",
+  "answer": "Math 233, 30%"
+ },
+ {
+  "item_idx": 79,
+  "question": "Which of the four courses require students to deliver a final presentation or poster session as part of the course requirements?",
+  "answer": "Sport Data Analytics I, Honors 391AH, and Educational Psychology 796"
+ },
+ {
+  "item_idx": 80,
+  "question": "Which of the four courses specify a required textbook title or list specific book chapters as required reading materials in the syllabus?",
+  "answer": "MATH 233, Honors 391AH, and Educational Psychology 796"
+ },
+ {
+  "item_idx": 81,
+  "question": "How is the final grade calculated in each course, and what specific evaluations (such as exams, presentations, or projects) are included or excluded?",
+  "answer": "The Social Simulation course grades are 75% participation and 25% final project, with no exams. The Structural Stability course grades are 50% homework and 50% final presentation, includes a midterm exam, and has no final exam."
+ },
+ {
+  "item_idx": 82,
+  "question": "What is the specific software tool emphasized in the Structural Stability course, and which variety of programming or simulation environments are listed for model implementations in the \"Further Reading\" sections of the Social Simulation course?",
+  "answer": "The Structural Stability course emphasizes ABAQUS. The Social Simulation course lists implementations in Stella, Matlab, Excel, Pascal, C, and Netlogo in its \"Further Reading\" sections."
+ },
+ {
+  "item_idx": 83,
+  "question": "Which of the four courses provide a specific URL for the University's Academic Honesty Policy within the provided text, and what are those URLs?",
+  "answer": "COMPSCI 466 (http://www.umass.edu/dean_students/codeofconduct/acadhonesty), CEE 549 (http://www.umass.edu/dean students/code conduct/acad honest.htm), and Epidemiology in Public Health (https://www.umass.edu/honesty/resources)"
+ },
+ {
+  "item_idx": 84,
+  "question": "Which courses explicitly define the minimum score or percentage required to earn a grade of 'A' in their syllabus, and what are those specific minimums?",
+  "answer": "COMPSCI 466 (0.8), Epidemiology in Public Health (93), and CHEM 111 (90%)"
+ },
+ {
+  "item_idx": 85,
+  "question": "What are the specific penalties for late assignments in RES-ECON 213 and EDUC821, and under what three specific conditions can a late assignment in Sport Management 461-01 still earn full credit?",
+  "answer": "RES-ECON 213 imposes a 15% daily penalty, EDUC821 reduces the grade by one letter grade per day, and Sport Management 461-01 allows full credit if submitted before the answer key is available, before the grading process starts, or before the assignment is reviewed in class."
+ },
+ {
+  "item_idx": 86,
+  "question": "Which course explicitly states that passing off someone else's work as one's own will result in failing the course, and how does the range of potential sanctions in Sport Management 461-01 compare to the general statement regarding sanctions in RES-ECON 213?",
+  "answer": "EDUC821 states that passing off work results in failing the course; Sport Management 461-01 specifies sanctions ranging from a letter-grade reduction or zero on an assignment to a failing course grade, whereas RES-ECON 213 states only that appropriate sanctions may be imposed."
+ },
+ {
+  "item_idx": 87,
+  "question": "What percentage of the total grade is allocated to the laboratory component in the General Chemistry course versus the GIS course, and what is the automatic grade penalty in the GIS course for missing three or more assignments?",
+  "answer": "~17% for General Chemistry and 45% for GIS; an F for the course."
+ },
+ {
+  "item_idx": 88,
+  "question": "What is the policy on electronic devices in the General Chemistry classroom, how are iClicker points awarded in that course, what visual requirement is necessary to avoid a participation deduction in the GIS course, and what is the enforcement policy regarding the timing of academic dishonesty reports in the Chemistry syllabus?",
+  "answer": "The class is an electronic-free zone; points are awarded for participation regardless of answer correctness; the student's face must be seen during the semester; there is no statute of limitations on academic dishonesty."
+ },
+ {
+  "item_idx": 89,
+  "question": "What are the specific advance notification requirements for students who need to miss a class or request an extension on assignments in LINGUIST 101, Educational Psychology 796, PHYSICS 606, and Stat 111?",
+  "answer": "In LINGUIST 101, students should notify the instructor or TA for absences and provide advance notice for religious observance. In Educational Psychology 796, students must notify the instructor via email prior to class for absences and negotiate extensions at least 48 hours before the due date. In PHYSICS 606, students must notify the instructor at least 24 hours before the due date for extenuating circumstances affecting homework. In Stat 111, students must notify the instructor at least one week before the exam for schedule conflicts or university travel."
+ },
+ {
+  "item_idx": 90,
+  "question": "Which courses explicitly allow or encourage collaboration on homework or assignments, and what specific restrictions apply to the submission of work in those courses?",
+  "answer": "LINGUIST 101 includes group problem solving in sections, but copying homework responses is prohibited. Educational Psychology 796 requires individual capstone deliverables, though students share a draft with a partner for feedback. PHYSICS 606 encourages students to work with peers on homework, but solutions must be written up independently. Stat 111 allows students to discuss homework with others, but they must write their own answers. Introduction to Game Theory requires students to discuss scientific papers in small groups during exercise sessions after becoming familiar with the paper beforehand."
+ },
+ {
+  "item_idx": 91,
+  "question": "Which two courses explicitly state that there is no required textbook for students to purchase, and in the Introductory Biology BIOL 151 course, what is the specific item required for participation credit?",
+  "answer": "The course on privacy issues on the Internet and Introductory Biology BIOL 151; iClicker Cloud"
+ },
+ {
+  "item_idx": 92,
+  "question": "Which course implements a policy where a higher score on the final exam replaces a lower score on a mid-term exam, and what is the specific requirement regarding the mid-term exam for this policy to take effect?",
+  "answer": "Introductory Biology BIOL 151; The student must take the mid-term exam"
+ },
+ {
+  "item_idx": 93,
+  "question": "What is the highest percentage weight assigned to any single graded component across all the provided courses, and which course(s) utilize this weight?",
+  "answer": "50% (ECE 4670 and MSCI 790)"
+ },
+ {
+  "item_idx": 94,
+  "question": "What is the longest advance notice period required for exam accommodations by Disability Services specified in the syllabi, and which course requires this duration?",
+  "answer": "Three weeks (CHEM 122H Honors General Chemistry)"
+ },
+ {
+  "item_idx": 95,
+  "question": "Excluding the course that details its instructional format using 'SWS', what is the total credit value of the remaining courses, and what is the maximum page limit (excluding references) for the final project in the course where this project accounts for the lower percentage of the grade?",
+  "answer": "6 credits; 15 pages"
+ },
+ {
+  "item_idx": 96,
+  "question": "What is the combined percentage weight of the 'Course project' and 'Participation in class discussions' in the course where the instructor holds office hours on Friday?",
+  "answer": "70%"
+ },
+ {
+  "item_idx": 97,
+  "question": "Comparing the final exam schedules for both courses, which exam is scheduled earlier in the day on December 14th, and what is the weight percentage of that exam?",
+  "answer": "The ISE 4100 final exam is scheduled earlier (10am-11:45am) and has a weight percentage of 25%."
+ },
+ {
+  "item_idx": 98,
+  "question": "What is the combined percentage weight of the lecture and lab quizzes in KIN 270, and how does this total compare to the percentage weight of the quizzes in ISE 4100?",
+  "answer": "The combined weight of lecture and lab quizzes in KIN 270 is 20%, which is 5% higher than the 15% weight of quizzes in ISE 4100."
+ },
+ {
+  "item_idx": 99,
+  "question": "Among the five courses described in the documents, which course allocates the highest percentage weight to a single component of the final grade, and what is that specific percentage?",
+  "answer": "MSCI 790 (The Marine Microbiome) allocates 50% to the course project."
+ },
+ {
+  "item_idx": 100,
+  "question": "Which of the five courses listed in the documents uses a grading scale where the minimum numerical score required to receive an 'A' is the highest among all courses, and what is that minimum score?",
+  "answer": "EDUC821 (Advanced Validity Theory and Test Validation) requires a minimum score of 94."
+ },
+ {
+  "item_idx": 101,
+  "question": "What is the highest weighted assessment component in the Federal Budgeting course, and how does this percentage compare to the 'Presentations' component in the Chemistry course, the 'Exams' component in the Operations Research course, and the 'Supervising Practitioner and Program Supervisor' component in the Student Teaching course?",
+  "answer": "The highest weighted component in the Federal Budgeting course is 'Overall class participation' at 40%. This is lower than the 'Presentations' component in the Chemistry course (50%), the 'Exams' component in the Operations Research course (50%), and the 'Supervising Practitioner and Program Supervisor' component in the Student Teaching course (75%)."
+ },
+ {
+  "item_idx": 102,
+  "question": "What is the specific penalty for submitting work within the first 24 hours after the deadline in the Operations Research course, what is the maximum credit available for assignments submitted 8 or more days late in the Student Teaching course, and what are the late work policies described in the Chemistry and Federal Budgeting documents?",
+  "answer": "The Operations Research course applies a 15% penalty for work submitted within the first 24 hours, while the Student Teaching course allows a maximum of 50% credit for assignments submitted 8 or more days late. The Chemistry course document does not specify a late penalty, and the Federal Budgeting course document states that late assignments result in a drop of at least one letter grade per day."
+ },
+ {
+  "item_idx": 103,
+  "question": "Which of the two courses that assign exactly 20% of the final grade to reflections requires students to write at least 150 words for the discussion question option of this component?",
+  "answer": "Autism Spectrum Disorder (PSYCH 397D)"
+ },
+ {
+  "item_idx": 104,
+  "question": "Which course explicitly states there is no exam and allocates 25% of the final grade to a flexible seminar project that can be a replication or extension of an existing model?",
+  "answer": "SOC 795E-01 – Modeling Emergence: Social Simulation"
+ },
+ {
+  "item_idx": 105,
+  "question": "Which three courses contain the specific text stating that 'Academic dishonesty includes but is not limited to: cheating, fabrication, plagiarism, and facilitating dishonesty,' and what is the basis for ethical conduct listed in the Educational Psychology course?",
+  "answer": "MKTG 497G, CE-ENGIN 597J, and PSYCH 397D contain the text; Ed Psych 796 lists 'ethical standards established in educational psychology and Learning Sciences fields'."
+ },
+ {
+  "item_idx": 106,
+  "question": "Based on the grading structures, which two courses assign a weight of 60% to a culminating project or report in lieu of a final exam, and which course assigns a weight of 30% to a group project that includes a presentation to an instructor and client?",
+  "answer": "CE-ENGIN 597J and Ed Psych 796 assign 60% to the project; MKTG 497G assigns 30% to the group project."
+ },
+ {
+  "item_idx": 107,
+  "question": "How do the policies regarding late assignments and the use of resources during exams differ among the Accounting 371, Astron 101, and Physics 132 courses?",
+  "answer": "Accounting 371 does not accept late assignments but allows open book exams. Astron 101 accepts late assignments only with a valid excuse and official note, and allows open book and open notes exams. Physics 132 accepts late homework for 80% credit until the next exam, prohibits resources for the individual exam portion, and includes a collaborative exam portion."
+ },
+ {
+  "item_idx": 108,
+  "question": "What are the consequences for academic dishonesty and the policies on team collaboration for major assessments in the Accounting, Astronomy, and Physics courses?",
+  "answer": "In Accounting 371, appropriate sanctions are imposed for dishonesty, but students may work in teams of up to 4 on the income tax return. In Astron 101, assignments with cheating receive a grade of 0, and collaboration is only permitted on observations. In Physics 132, cheating on an exam results in failing the class, and while peer collaboration is encouraged for homework, exams have individual portions that must be completed alone."
+ },
+ {
+  "item_idx": 109,
+  "question": "Considering the assessment structures, what is the name of the component in the Ornithology course that meets for three hours weekly and constitutes the highest percentage of the final grade, and what is the total combined weight of the two components tied for the highest value in the Tax Research course?",
+  "answer": "Laboratory (35%) and 50%"
+ },
+ {
+  "item_idx": 110,
+  "question": "What credit policy applies to the assessment component worth 20% of the grade in the Tax Research course, and how does this differ from the penalty policy for the component worth 5% in the Ornithology course?",
+  "answer": "Full credit for submitting the homework assignment, compared to a 50% grade reduction for late submission"
+ },
+ {
+  "item_idx": 111,
+  "question": "What percentage of the final grade is allocated to class participation in the Federal Budgeting course, and what is the percentage for the combined Reading Report & Class Participation category in the Intelligent Tutoring course?",
+  "answer": "40% and 30%"
+ },
+ {
+  "item_idx": 112,
+  "question": "Which course requires students to purchase a packet to pay for photocopying costs, and which course mandates a 4th edition textbook by Gill and Prum?",
+  "answer": "Intelligent Tutoring and Biology 544"
+ },
+ {
+  "item_idx": 113,
+  "question": "What is the maximum page length for the two individual written assignments in the Management course, what are the page length ranges for the final paper in the Philosophy course for both undergraduate and graduate students, and when is the homework assignment due in the Food Chemistry course?",
+  "answer": "2 pages; 10-15 pages for undergraduates and 15-30 pages for graduate students; November 3rd at 11:59pm"
+ },
+ {
+  "item_idx": 114,
+  "question": "What is the maximum time limit for the team pitch in the Management course, the expected duration range for the class presentations in the Philosophy course, the duration of the open window for online quizzes in the Food Chemistry course, and the deadline for bonus points in the Food Chemistry course?",
+  "answer": "5 minutes; 30 minutes to half the class; 48 hours; December 8th at 11:59pm"
+ },
+ {
+  "item_idx": 115,
+  "question": "What are the specific penalties for unexcused absences and improper electronic device use, and what are the policies regarding make-up exams detailed in the provided syllabi?",
+  "answer": "In the intelligent tutoring systems course, missing more than two classes results in a grade drop by a letter grade. In the Asian Americans in Media course, five points are deducted for every unexcused absence starting September 16. Improper use of a mobile phone or laptop can result in a deduction of up to 20 points. Regarding make-up exams, CHEM 122H requires contacting the instructor for documented conflicts or illness, while the Asian Americans in Media course assesses a late penalty of up to 20 points for make-up exams not considered excused."
+ },
+ {
+  "item_idx": 116,
+  "question": "What are the specific prerequisites, required textbooks, and office locations for the intelligent tutoring systems course, CHEM 122H, and the Asian Americans in Media course?",
+  "answer": "The intelligent tutoring systems course requires CS 534 Artificial Intelligence or permission, uses a required reading packet, and holds office hours in FL 237. CHEM 122H requires Secondary school chemistry, Chem 121H, and Math 131, uses \"Chemistry: Atoms First\", and holds office hours in 745 LGRT. The Asian Americans in Media course uses \"Global Asian American Popular Cultures\" and holds office hours in Thompson 828."
+ },
+ {
+  "item_idx": 117,
+  "question": "Which course requires weekly written submissions to be a 'one-page single-spaced explication' and what is the specific time on Sunday when these submissions are due?",
+  "answer": "SOC 795E-01 – Modeling Emergence: Social Simulation; Noon"
+ },
+ {
+  "item_idx": 118,
+  "question": "In the course where the final project is worth 40 points, what is the maximum number of additional classmates allowed in a group for the final project?",
+  "answer": "Three"
+ },
+ {
+  "item_idx": 119,
+  "question": "How are individual grades determined for group work in the first course, and what is the policy on receiving help during exams in the second course?",
+  "answer": "In the first course, individual grades for group work are determined by soliciting private evaluations from all group members to allocate responsibility for the total effort. In the second course, help from others is not permitted for exams, and unauthorized sharing or collaboration constitutes academic dishonesty."
+ },
+ {
+  "item_idx": 120,
+  "question": "What are the requirements and weight of the project in the first course, and what are the specific required materials and weight of the lab in the second course?",
+  "answer": "In the first course, the project requires building an adaptive educational system and accounts for 40% of the final grade. In the second course, the lab requires American Optical Safety Glasses #484A and a Student Lab Notebook, and accounts for 20% of the grade."
+ },
+ {
+  "item_idx": 121,
+  "question": "What is the combined percentage weight of the assignments labeled 'Problem sets' in the Epidemiology course and 'Homework assignments' in the Privacy course?",
+  "answer": "75%"
+ },
+ {
+  "item_idx": 122,
+  "question": "What is the daily late penalty percentage for assignments in both courses, and which course specifies a two-day grace period without penalty?",
+  "answer": "10%; Epidemiology in Public Health"
+ },
+ {
+  "item_idx": 123,
+  "question": "Which courses explicitly state that the lowest scores for specific assessments such as quizzes, observations, or clicker responses will be dropped?",
+  "answer": "ASTRON 101, Biology 582, and RES-ECON 213"
+ },
+ {
+  "item_idx": 124,
+  "question": "Which courses require the use of an iClicker for quizzes or in-class participation?",
+  "answer": "Biology 582 and RES-ECON 213"
+ },
+ {
+  "item_idx": 125,
+  "question": "Comparing the grading scales and late submission policies across the provided syllabi, which course requires the highest minimum percentage for an 'A' grade and which course applies the largest percentage deduction for work submitted within the first 24 hours after the deadline?",
+  "answer": "MIE 380 requires a minimum of 93% for an 'A' and applies a 15% deduction for the first 24 hours late."
+ },
+ {
+  "item_idx": 126,
+  "question": "Which two courses assign a weight of 25% to their Final Exam, and what is the combined percentage weight of the Excels and Reports assignments in the Quantitative Analysis course?",
+  "answer": "ASTRON 101 and MIE 380 assign 25% to the Final Exam; the combined weight of Excels and Reports in the Quantitative Analysis course is 65%."
+ },
+ {
+  "item_idx": 127,
+  "question": "What are the specific software or digital platforms used for distributing course materials and completing assignments in ISE 4100, PHYSICS 606, and Stat 111?",
+  "answer": "ISE 4100 uses CarmenCanvas for materials and ARENA for labs; PHYSICS 606 uses Moodle for materials and homework; Stat 111 uses Moodle for materials and WebAssign for homework and the eBook."
+ },
+ {
+  "item_idx": 128,
+  "question": "How do the policies regarding late homework submissions and exam make-up requests differ among ISE 4100, PHYSICS 606, and Stat 111?",
+  "answer": "ISE 4100 does not accept late assignments; PHYSICS 606 deducts 10% per day for late homework (up to 5 days) and requires at least a week's notice for exam conflicts or 24 hours for extenuating circumstances; Stat 111 does not allow homework make-ups and requires at least one week's notice for exam conflicts (excluding medical emergencies)."
+ },
+ {
+  "item_idx": 129,
+  "question": "Which courses require students to purchase a specific textbook?",
+  "answer": "MIE 380 and SOC 795E-01"
+ },
+ {
+  "item_idx": 130,
+  "question": "Which courses allocate 75% of the final grade to a single evaluation category?",
+  "answer": "MUSIC-ED 500K/500U and SOC 795E-01"
+ },
+ {
+  "item_idx": 131,
+  "question": "What are the specific content requirements for the weekly log and class presentations in the Grounding course, and what are the submission guidelines for homework and the exam policy in the Structural Stability course?",
+  "answer": "The weekly log must include three questions and an attempt to answer one, while class presentations must include a handout and last 30 minutes to half the class. Homework in the Structural Stability course is due on Thursdays at the beginning of class, and there is no final exam."
+ },
+ {
+  "item_idx": 132,
+  "question": "What readings are assigned for the 'Basics' topic in the Grounding course, how are these materials distributed, and what are the prerequisites and text requirements for the Structural Stability course?",
+  "answer": "The readings for 'Basics' include Chapter 1 'Introduction' from the Raven volume and sections 1.4 and 3.1 of the Stanford Encyclopedia of Philosophy entry on 'Metaphysical Grounding', distributed as PDFs on Moodle. The Structural Stability course prerequisites are CE-ENGIN 331 & MATH 331 or equivalent, and there is no required text."
+ },
+ {
+  "item_idx": 133,
+  "question": "What is the combined percentage weight of the draft Introduction and draft Methods components in the psychology research project, what is the maximum bonus percentage from SONA credits available in the psychology course, does the psychology course require a textbook, and what is the title of the textbook used in the mathematics course?",
+  "answer": "8%; 3.0%; No; Calculus: Early Transcendentals"
+ },
+ {
+  "item_idx": 134,
+  "question": "What are the five specific circumstances listed in the mathematics syllabus that justify a make-up exam, and what are the four types of behavior explicitly listed as examples of academic dishonesty in the psychology syllabus?",
+  "answer": "Multiple evening exams at the same time, medical problems, emergency absences from classes, religious observances, and other circumstances; cheating, fabrication, plagiarism, and facilitating dishonesty"
+ },
+ {
+  "item_idx": 135,
+  "question": "What is the result for a Biology student who misses an exam with a valid excuse, what grade does a Management student receive for an unexcused exam absence, and how do the recommended timeframes for disability accommodation notifications differ between the two courses?",
+  "answer": "The exam is dropped; a grade of zero; Biology recommends notification as soon as possible, while Management requires notification within the first two weeks of the semester."
+ },
+ {
+  "item_idx": 136,
+  "question": "What application is used for participation in the Management course, and is the grading based on quality or quantity? In the Biology course, what is the minimum percentage of daily questions required for credit, and what happens with old clicker versions?",
+  "answer": "Top Hat Pro; quality; 75%; old versions will not work appropriately."
+ },
+ {
+  "item_idx": 137,
+  "question": "Which course dedicates the highest percentage of its final grade to a final project, and how does this percentage compare to the weight of the final exam in Math 331 and the reports in Chem 315?",
+  "answer": "The privacy course dedicates 40%, which is greater than the 30% weight of the final exam in Math 331 and the 30% weight of reports in Chem 315."
+ },
+ {
+  "item_idx": 138,
+  "question": "What are the specific digital platforms or software tools identified for submitting assignments, homework, or reflections in the Math 331, Sociology 795E, Chemistry 315, and Privacy courses?",
+  "answer": "Math 331 uses WileyPLUS; Sociology 795E uses Moodle for reflections; Chem 315 uses Gradescope; and the Privacy course uses Collab."
+ },
+ {
+  "item_idx": 139,
+  "question": "Which course explicitly prohibits the use of calculators during exams, while another course in the documents lists a calculator as a required tool for exams, quizzes, homework, and in-class activities?",
+  "answer": "MATH 331"
+ },
+ {
+  "item_idx": 140,
+  "question": "Which course provides a specific cost estimate for required materials totaling between $23.25 and $58, whereas another course explicitly states that there is no textbook for the course that students need to purchase?",
+  "answer": "Physics 132"
+ },
+ {
+  "item_idx": 141,
+  "question": "Which course allocates the highest percentage of its final grade to participation?",
+  "answer": "SOC 795E-01 (75%)"
+ },
+ {
+  "item_idx": 142,
+  "question": "Which courses provide a grace period for late assignments, and which one offers the longer duration?",
+  "answer": "CHEM 122H (24 hours) and the course on privacy issues on the Internet (12 hours); CHEM 122H offers the longer duration"
+ },
+ {
+  "item_idx": 143,
+  "question": "If a student in the course covering 'Simple Markovian Queuing Models I' submits their homework 25 hours late, what is the late penalty percentage, and is this penalty policy the same for the course where the 'Needs Assessment' is due on October 25?",
+  "answer": "20%; No, the other course gives zero credit for late hand-ins."
+ },
+ {
+  "item_idx": 144,
+  "question": "In the course that requires a text by Carlos Bulosan, what is the email subject line requirement, and what is the weight of the 'Final Exam' in the course that uses the textbook by Shortle, Thompson, Gross, and Harris?",
+  "answer": "Please use 'ENG 204' as part of your subject heading; 25%."
+ },
+ {
+  "item_idx": 145,
+  "question": "What is the total percentage weight of the assessments associated with the only required purchase in the Biology course and the assessments that utilize the WebAssign platform or occur during discussion sections in the Mathematics course?",
+  "answer": "21%"
+ },
+ {
+  "item_idx": 146,
+  "question": "What is the name of the extra help resource listed in both the Biology and Mathematics syllabi, and what percentage of the Biology course grade is derived from the component identified as the only required purchase?",
+  "answer": "Learning Resource Center; 1%"
+ },
+ {
+  "item_idx": 147,
+  "question": "In KIN 270, what is the combined percentage of the final grade allocated to \"Team peer review\" and \"Lab preparation and participation,\" and in ECE 4670, which specific numbered labs permit students to work in pairs?",
+  "answer": "15%; Labs 4 and 5"
+ },
+ {
+  "item_idx": 148,
+  "question": "While KIN 270 lecture exams are open-book and timed, what does the academic integrity policy of ECE 4670 state regarding discussion and collaboration on homework and laboratory assignments?",
+  "answer": "It is permitted and encouraged"
+ },
+ {
+  "item_idx": 149,
+  "question": "What is the penalty for late submission of the presentation slides in the Nutrition course, what is the consequence of an unapproved absence in the Mechanical Engineering Laboratory I course, and which course requires a minimum of 40% in both coursework and examination components to pass?",
+  "answer": "5 points penalty; a zero for the quiz and memo; Solid State Analysis (BCH8016)"
+ },
+ {
+  "item_idx": 150,
+  "question": "Which laboratory exercise investigates fracture toughness, which lecture topic covers vitamins and minerals involved in bone health, and which instruments are listed in the learning outcomes of the Solid State Analysis course for characterizing materials?",
+  "answer": "Lab 3 (Fracture mechanics); Vitamins and minerals involved in bone health; XPS, SEM, TEM, and XAS"
+ },
+ {
+  "item_idx": 151,
+  "question": "Which courses explicitly mandate the use of the R programming language for data analysis, exercises, or problem sets?",
+  "answer": "FINANCE 408 and Human Genome Analysis (BIOLOGY 497G/697G)"
+ },
+ {
+  "item_idx": 152,
+  "question": "Among the courses that specify a grading scale, which one sets the minimum threshold for an 'A' grade at 94, distinct from the others that set it at 93?",
+  "answer": "EDUC821: Advanced Validity Theory and Test Validation"
+ },
+ {
+  "item_idx": 153,
+  "question": "Which course allocates the highest percentage of the final grade to examinations (including midterms and finals), and what is that specific percentage?",
+  "answer": "RES-ECON 213 (65%)"
+ },
+ {
+  "item_idx": 154,
+  "question": "Which two courses require the use of an iClicker device for participation, and in the course that combines iClicker usage with asynchronous forum posts, what percentage of the final grade is determined by those forum posts?",
+  "answer": "BIOCHEM 320 and RES-ECON 213; 20%"
+ },
+ {
+  "item_idx": 155,
+  "question": "What are the specific percentage ranges or cutoffs for an 'A-' grade and a failing grade ('F') in the courses that provide a detailed grading scale?",
+  "answer": "In Biology 582, an 'A-' is 92.99-90 and an 'F' is Below 60. In Management 462, the cutoff for an 'A-' is 90 and an 'F' is below 50. In CE-ENGIN 597J, an 'A-' is 90-92% and an 'F' is <60%. In BIOL 151, an 'A-' is 90-92.9% and an 'F' is 0-59.9%. SOC 795E-01 does not provide a detailed grading scale."
+ },
+ {
+  "item_idx": 156,
+  "question": "Which courses require a specific textbook or coursepack, and what are the titles or sources of these materials, while noting which courses do not require one?",
+  "answer": "Biology 582 requires \"From DNA to Diversity: Molecular Genetics and the Evolution of Animal Design, 2nd edition\". SOC 795E-01 requires \"Micromotives and Macrobehavior\" by Thomas C. Schelling. Management 462 requires an Electronic Coursepack from Harvard Business Publishing. BIOL 151 states there is no required textbook. CE-ENGIN 597J does not list a required textbook in the provided course details."
+ },
+ {
+  "item_idx": 157,
+  "question": "What is the result when you add the percentage weight of the weekly quizzes in the Bias in the American Legal System course to the percentage weight of the project-based analytics assignments in the Learning Analytics Concepts course, and then subtract the percentage weight of class participation in the Federal Budgeting Process course?",
+  "answer": "60%"
+ },
+ {
+  "item_idx": 158,
+  "question": "Unlike the Federal Budgeting Process course, which penalizes late assignments with a drop of at least one letter grade per day, what specific point penalty is applied for each calendar day the major paper on bias mitigation is late in the Bias in the American Legal System course?",
+  "answer": "Five points"
+ },
+ {
+  "item_idx": 159,
+  "question": "What software suite is utilized for labs in both courses, and what are the specific operating system requirement for a personal computer in the Spring 2023 course alongside the minimum storage requirement for the introductory course?",
+  "answer": "ArcGIS Pro; a MS Windows computer is required for the Spring 2023 course, and at least 16 GB of storage is required for the introductory course."
+ },
+ {
+  "item_idx": 160,
+  "question": "How do the policies regarding mandatory in-person attendance and the components of the participation grade differ between the introductory course and the Spring 2023 course?",
+  "answer": "The introductory course does not mandate live in-person attendance, whereas the Spring 2023 course requires attendance in normal circumstances; the introductory participation grade is based on completing pre- and post-tests and weekly surveys, while the Spring 2023 participation grade includes a deduction if the instructor has never seen the student's face."
+ },
+ {
+  "item_idx": 161,
+  "question": "Which course requires students to submit notes on all required readings that constitute 5% of the final grade and are penalized by 75% if submitted more than 24 hours late?",
+  "answer": "Biology 544, Ornithology"
+ },
+ {
+  "item_idx": 162,
+  "question": "Which course includes 'The cell,' 'Biological Molecules,' and 'Cell signaling' among its covered topics and allocates a combined 40% of the grade to two mid-term exams?",
+  "answer": "Introductory Biology BIOL 151"
+ },
+ {
+  "item_idx": 163,
+  "question": "The Ornithology course aims to provide a sound foundation for avian biology, while the GIS course aims to enable contributions to various disciplines through spatial analysis; what specific singing behavior development must Ornithology students understand, and what two data models must GIS students explain properties of?",
+  "answer": "Ornithology students must understand how oscine singing behavior develops, and GIS students must explain the properties of vector and raster data models."
+ },
+ {
+  "item_idx": 164,
+  "question": "What is the percentage weight of the final exam in the Epidemiology, Statistics, and Mathematics courses, what is the total weight of exams in the Psychology course, and what are the weights of the two assessment components in the Solid State Analysis course?",
+  "answer": "15% (Epidemiology), 25% (Statistics), 30% (Mathematics), 30% (Psychology), and 50% for each of the two components (Presentations and Reports) in Solid State Analysis."
+ },
+ {
+  "item_idx": 165,
+  "question": "What are the stated penalties for late assignments in the Epidemiology and Psychology courses, what is the late homework policy for the Mathematics course, and do the Statistics or Solid State Analysis syllabi provide a specific late policy for homework?",
+  "answer": "Epidemiology applies a 10% penalty per day after a two-day grace period; Psychology deducts 10% per day; Mathematics does not accept late homework; and neither Statistics nor Solid State Analysis provide a specific late policy for homework."
+ },
+ {
+  "item_idx": 166,
+  "question": "What are the minimum percentage scores required to receive an 'A' grade in the courses Cancer Biology, Elementary Biochemistry, Topics in Financial Technology, From DNA to Diversity, and Advanced Validity Theory, and which one requires the highest score?",
+  "answer": "Cancer Biology requires 93.000%, Elementary Biochemistry requires 93.00%, Topics in Financial Technology requires 93%, From DNA to Diversity requires 93%, and Advanced Validity Theory requires 94%. Advanced Validity Theory requires the highest score."
+ },
+ {
+  "item_idx": 167,
+  "question": "What are the titles and authors of the required textbooks for the courses Cancer Biology, Elementary Biochemistry, From DNA to Diversity, and Advanced Validity Theory?",
+  "answer": "Cancer Biology: The Biology of Cancer, 2nd Edition by Robert A. Weinberg. Elementary Biochemistry: Biochemistry, Concepts and Connections, 2nd edition by Appling, Anthony-Cahill, and Mathews. From DNA to Diversity: From DNA to Diversity: Molecular Genetics and the Evolution of Animal Design, 2nd edition by Carroll SB, Grenier JK, and Weatherbee SD. Advanced Validity Theory: Standards for Educational and Psychological Testing by American Educational Research Association, American Psychological Association, & National Council on Measurement in Education."
+ },
+ {
+  "item_idx": 168,
+  "question": "What is the policy regarding late homework in Math 651, and what specific documentation is required for a non-medical emergency affecting an exam? Additionally, in EDUC 623, what is the grade weight of the Project Proposal, and which specific circumstances are explicitly listed as not counting as 'extreme' for assignment extensions?",
+  "answer": "Late homework will NOT be accepted; a note from the Office of the Dean of Students; 20%; assignments in other classes and research studies"
+ },
+ {
+  "item_idx": 169,
+  "question": "In EDUC 623, what is the title of the sub-project due on November 15, and what is the publication year of the reading by Garcia listed in the schedule for the week of November 5? In Math 651, what is the title of the main text required for the course, and what is the prerequisite knowledge regarding Math 523?",
+  "answer": "Risks and Challenges; 2016; An Introduction to Numerical Analysis; Knowledge of Math 523"
+ },
+ {
+  "item_idx": 170,
+  "question": "Which of the three courses features a cumulative final exam, whereas the other two courses either hold a non-cumulative assessment during the final exam period or do not have a final exam at all?",
+  "answer": "General Chemistry I (CHEM 111)"
+ },
+ {
+  "item_idx": 171,
+  "question": "Which course applies the strictest penalty for late submissions of a specific assignment type, reducing the grade by 75% if the work is submitted more than 24 hours after the deadline?",
+  "answer": "Biology 544 (Ornithology)"
+ },
+ {
+  "item_idx": 172,
+  "question": "What is the point value of the OWL homework component in CHEM 111, what percentage of the total grade does OWL homework represent in CHEM 122H, how many deadline extensions are permitted for mastery OWL assignments in CHEM 111, and what is the duration of the grace period for OWL assignments in CHEM 122H?",
+  "answer": "115 points; 10%; four; 24 hours"
+ },
+ {
+  "item_idx": 173,
+  "question": "Regarding classroom policies and materials, what specific device is required for lecture engagement in CHEM 111, what is the policy on sharing this device, what is the rule regarding cell phone use in the CHEM 111 classroom, and what specific materials are required for examinations in CHEM 122H?",
+  "answer": "i>clicker2 Transmitter; sharing is not permitted; must be turned off; scientific calculator and 2 pencils with erasers"
+ },
+ {
+  "item_idx": 174,
+  "question": "What are the maximum page limits for the individual written assignments in the Social Entrepreneurship and Educational Psychology courses, and does the Statistical Modeling course specify a limit for its project?",
+  "answer": "The Social Entrepreneurship course limits the Social Entrepreneur Profile and Social Venture Profile to a maximum of two pages each; the Educational Psychology course limits the Capstone Project to 8 pages; the Statistical Modeling course does not specify a page limit for its project."
+ },
+ {
+  "item_idx": 175,
+  "question": "What are the specific dates and percentage weights for the midterm and final exams in the Social Entrepreneurship and Statistical Modeling courses?",
+  "answer": "In Social Entrepreneurship, Midterm Exam 1 is on Monday, March 27 (20%) and Midterm Exam 2 is on Monday, May 3 (20%). In Statistical Modeling, the Midterm exam is on Tuesday, November 15, 2022 (20%) and the Final exam is a take-home due Friday, December 16, 2022 (15%)."
+ },
+ {
+  "item_idx": 176,
+  "question": "In the course where a final grade of 70-77 receives a 'C', on which day of the week are the instructor's drop-in hours held?",
+  "answer": "Wednesdays"
+ },
+ {
+  "item_idx": 177,
+  "question": "In the course where the required textbook is 'Foundations of Epidemiology', what is the specific late submission penalty applied after the grace period, and what is the minimum percentage required for an 'A' grade in the other course?",
+  "answer": "10%; 94"
+ },
+ {
+  "item_idx": 178,
+  "question": "What is the consequence for a student arriving more than 15 minutes late to a Mechanical Engineering lab session, and under what specific circumstances can a lab be rescheduled? In the Astronomy course, during which date range are daily observations required, and what score is awarded for observations with significant preparations?",
+  "answer": "Not allowed to perform lab and zero for quiz & memo; health-related reasons; July 24th and August 4th; 100 points."
+ },
+ {
+  "item_idx": 179,
+  "question": "Which specific graded components allow students to have a set number of submissions excused or dropped without penalty, and what is the allowance for each?",
+  "answer": "In the Social Entrepreneurship course, students can miss up to 3 weekly discussion posts on BBL. In the Individual Income Taxes course, students can miss one homework assignment and have the lowest 2 quizzes dropped."
+ },
+ {
+  "item_idx": 180,
+  "question": "What constitutes the total percentage weight of all examinations toward the final grade in the courses that include them?",
+  "answer": "The total examination weight is 40% in the Social Entrepreneurship course and 45% in the Individual Income Taxes course."
+ },
+ {
+  "item_idx": 181,
+  "question": "Which of the four courses assigns an 'A' grade to a student who achieves a final score of 92.0?",
+  "answer": "PHYSICS 606: Classical Electrodynamics"
+ },
+ {
+  "item_idx": 182,
+  "question": "Which course requires the submission of the final paper through Turnitin for plagiarism checking?",
+  "answer": "Biology 582: From DNA to Diversity"
+ },
+ {
+  "item_idx": 183,
+  "question": "Which course describes class attendance as 'not mandatory' but 'highly recommended,' and how does this compare to the attendance policies of the other three courses?",
+  "answer": "PHYSICS 606 describes attendance as 'not mandatory' but 'highly recommended.' In contrast, MUSIC-ED 500K/500U requires '100% attendance' for seminars, GEO 468/668 requires attendance 'in normal circumstances,' and MSCI 790 requires students to 'attend every class period.'"
+ },
+ {
+  "item_idx": 184,
+  "question": "What specific dates are scheduled for the student presentations in the Federal Budgeting course, and how does the assessment weight of the final presentation in that course compare to the weight of weekly assignments in the Music Education seminar?",
+  "answer": "The presentations are scheduled for February 28 and March 7; both the final presentation in the Federal Budgeting course and the weekly assignments in the Music Education seminar are worth 30% of the final grade."
+ },
+ {
+  "item_idx": 185,
+  "question": "What assignment is due on February 18 according to the schedule, and what is the penalty for submitting this assignment one day late compared to the credit available for a Music Education seminar assignment submitted one day late?",
+  "answer": "A one-page memo comparing the President’s FY 2023 budget request to the program’s FY 2022 budget is due; in the Federal Budgeting course, the penalty is a drop of at least one letter grade, while in the Music Education seminar, the maximum credit is 75%."
+ },
+ {
+  "item_idx": 186,
+  "question": "Considering the grading scales for the Epidemiology in Public Health, Learning Analytics Concepts, and Individual Income Taxes courses, which specific course requires a minimum score of 94% to earn an 'A' grade?",
+  "answer": "Individual Income Taxes (Accounting 371)"
+ },
+ {
+  "item_idx": 187,
+  "question": "Which course features three exams that each account for 15% of the final grade, and what is the combined percentage weight of the midterm and final exams in the Epidemiology in Public Health course?",
+  "answer": "Individual Income Taxes (Accounting 371); 30%"
+ },
+ {
+  "item_idx": 188,
+  "question": "What are the specific policies regarding the number of attempts and the score calculation for online homework assignments in the Chemistry and Economics courses?",
+  "answer": "In Chemistry, assignments can be repeated as often as desired, and the best score completed before the deadline counts. In Economics, students are allowed infinite, untimed attempts, and only the best attempt for each homework will be counted."
+ },
+ {
+  "item_idx": 189,
+  "question": "How does the policy for handling missed midterm exams due to excused absences in the Economics course compare to the Chemistry course's policy for conflicts or illness?",
+  "answer": "In the Economics course, there are no make-up exams; missed exams receive 0 points, though the weight may shift to the final exam for excused absences. In the Chemistry course, the instructor works with the student to find a time to take a make-up exam for conflicts or illness."
+ },
+ {
+  "item_idx": 190,
+  "question": "What are the specific policies or consequences regarding student presence in Stat 111, CHEM 122H, the Privacy course, and the Game Theory course?",
+  "answer": "Stat 111 requires attendance at discussions and deducts up to 5% of the grade for absences; CHEM 122H mandates attendance at in-person sessions; the Privacy course requires masking during in-person office hours and follows university regulations; and the Game Theory course requires participation in at least 70% of exercise sessions to be eligible for the final exam."
+ },
+ {
+  "item_idx": 191,
+  "question": "How do the grading schemes for exams and quizzes in Stat 111, CHEM 122H, and the Privacy course differ from the assessment method described in the Game Theory course?",
+  "answer": "Stat 111 assigns specific percentage weights (Quizzes 10%, Tests 30%, Final 20%), CHEM 122H assigns specific point values (Midterms 600, Final 500), and the Privacy course assigns 15% to Quizzes, whereas the Game Theory course utilizes a written exam and awards bonus points for participation without detailing specific component weights."
+ },
+ {
+  "item_idx": 192,
+  "question": "Which course explicitly permits the use of Artificial Intelligence tools for assignments, provided students include a page describing the prompts used and how they verified the information?",
+  "answer": "SPP 697 PM"
+ },
+ {
+  "item_idx": 193,
+  "question": "Which course is scheduled to hold its final exam on May 23, 2023, from 3:30 PM to 5:30 PM at the Totman Physical Education Building Gymnasium?",
+  "answer": "MATH 331"
+ },
+ {
+  "item_idx": 194,
+  "question": "Considering the courses that explicitly define a daily percentage penalty for late assignment submissions, what is the percentage point difference between the highest and lowest daily penalty rates?",
+  "answer": "5%"
+ },
+ {
+  "item_idx": 195,
+  "question": "What is the percentage point difference between the course that allocates the highest weight to a final exam and the course that allocates the lowest weight to a final exam?",
+  "answer": "30%"
+ }
+]
