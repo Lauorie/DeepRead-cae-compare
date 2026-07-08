@@ -1,0 +1,726 @@
+{
+ "accuracy": 0.7692,
+ "n": 143,
+ "n_decided": 143,
+ "n_correct": 110,
+ "n_undecided": 0,
+ "judge_model": "glm-5.2",
+ "fallback_judge": "deepseek/deepseek-v4-flash",
+ "verdicts": {
+  "0": {
+   "correct": true,
+   "reason": "The model answer correctly covers both required parts: SAOKE's symbolic predicates (DESC, ISA) for hidden information and the hybrid HMM-LSTM's continuous emission HMM trained on LSTM states with k-means clustering for modeling hidden state dynamics.",
+   "judged_by": "glm-5.2"
+  },
+  "1": {
+   "correct": true,
+   "reason": "The model answer correctly covers all three parts: discrete uniform distributions yield best generalization in formal language learning, pretrained character embeddings significantly outperform random embeddings in Chinese NER, and clean speech teacher models improve convergence and lower WER in ove",
+   "judged_by": "glm-5.2"
+  },
+  "2": {
+   "correct": true,
+   "reason": "The model answer correctly covers all three parts: hidden units improve stability/convergence but not generalization for formal languages, common+private Bi-LSTMs enable worker-invariant feature extraction and outperform baselines for Chinese NER, and modular design improves generalization and train",
+   "judged_by": "glm-5.2"
+  },
+  "3": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all required deficiencies: for Encoder-Decoder-Reconstructor it covers over/under-translation, lack of coverage, and cross-entropy optimization, and for EGEL it covers poor GloVe performance with sparse tags and the inability of bag-of-words to integrate structu",
+   "judged_by": "glm-5.2"
+  },
+  "4": {
+   "correct": true,
+   "reason": "The model answer correctly covers all required parts: GloVe.840B.300d and counter-fitted embeddings for Yelp and Rotten Tomato, GloVe for HotpotQA, BioWordVec (domain-specific embeddings) for MedHop, and TransE-produced entity/relation vectors for WN18 and FB15k.",
+   "judged_by": "glm-5.2"
+  },
+  "5": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all the key architectural components for BiLSTM+A (embedding layer, bi-directional LSTMs, self-attention), STransE (entity vectors, two relation matrices, translation vector), and the Ranker-Reasoner (MatchLSTM with attention and bi-directional GRUs, feed-forwar",
+   "judged_by": "glm-5.2"
+  },
+  "6": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three architectures: MDVC uses Transformer with multi-head attention (and mentions the Bi-LSTM for localization), DOLORES uses a deep Bi-Directional LSTM, and txt2π uses bidirectional LSTMs, matching the golden answer with additional correct context.",
+   "judged_by": "glm-5.2"
+  },
+  "7": {
+   "correct": true,
+   "reason": "All three models are correctly described: MDVC uses concatenation plus two fully-connected layers, txt2pi uses Bidirectional FiLM layers for modulation, and DOLORES concatenates entity and relation vectors for the Bi-Directional LSTM, with extra correct detail about the weighted combination of LSTM ",
+   "judged_by": "glm-5.2"
+  },
+  "8": {
+   "correct": true,
+   "reason": "All four numbers match the golden answer exactly.",
+   "judged_by": "glm-5.2"
+  },
+  "9": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all four studies' tools: Stanford CoreNLP for HIBERT, LX Parser/FreeLing/DepPattern for NLI-PT, Moses Tokenizer for Fake News Filipino, and eSpeak for duality of patterning, with additional correct context.",
+   "judged_by": "glm-5.2"
+  },
+  "10": {
+   "correct": false,
+   "reason": "The model answer incorrectly attributes the class weighting and macro-averaged MAE to Document 1, but the golden answer assigns these strategies to the second study.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "11": {
+   "correct": false,
+   "reason": "The model answer covers the first study's back-translation and pre-training methods but fails to mention the second study's multitask learning approach that jointly learns ternary and fine-grained tasks to utilize distantly supervised data.",
+   "judged_by": "glm-5.2"
+  },
+  "12": {
+   "correct": true,
+   "reason": "All four datasets' vocabulary sizes and sample counts match the golden answer, with the model providing additional correct context (e.g., train/dev/test splits, testing samples) without contradicting any required information.",
+   "judged_by": "glm-5.2"
+  },
+  "13": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both studies' datasets (News Category Dataset and CTB6/SIGHAN 2005/Weibo) and their performance outcomes (4.6% average multiclass improvement and 96.21% F-score on CTB6 with best accuracies on 5 of 6 benchmarks), matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "14": {
+   "correct": true,
+   "reason": "The model answer correctly covers all three required parts: BLSTM as the encoder in ASR, two-stage BLSTM for character-based then contextual features in NER with CRF, and the modular structure using LACE CNN for frame-wise interpreting and BLSTM for speaker tracing and speech recognition.",
+   "judged_by": "glm-5.2"
+  },
+  "15": {
+   "correct": false,
+   "reason": "The model answer for QRNN is incomplete and does not mention the pooling subcomponent and its specific variants (f-pooling, fo-pooling, ifo-pooling) as required by the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "16": {
+   "correct": true,
+   "reason": "All three reported improvements match the golden answer: the MMID P@1 gain of 6.7% (45.2 vs 38.5), the 11.7 BLEU improvement on NIST Chinese-English, and up to 9% F1 increase when augmenting DementiaBank.",
+   "judged_by": "glm-5.2"
+  },
+  "17": {
+   "correct": true,
+   "reason": "The model answer correctly identifies COCO and STAIR for Japanese-English, WMT14 for English-French, and HAPD, HAFP, and Famous People (FP) as the three healthy-control-only datasets.",
+   "judged_by": "glm-5.2"
+  },
+  "18": {
+   "correct": true,
+   "reason": "The model answer correctly provides all three required values: 49.2% Macro F1 for MultiFC, 4% semantic consistency improvement for Dual-Train on LCSTS, and 0.9783 Binary F1 on i2b2.",
+   "judged_by": "glm-5.2"
+  },
+  "19": {
+   "correct": false,
+   "reason": "The model answer only covers the EmotionX challenge and completely omits the HIBERT challenge, including its masking-based pre-training strategy and the ROUGE scores on CNNDM and NYT50.",
+   "judged_by": "glm-5.2"
+  },
+  "20": {
+   "correct": true,
+   "reason": "The model answer correctly identifies spatial attention for VQA, the encoder LSTM's last hidden state as a context vector for visual storytelling, and bidirectional attention for question-aware context embeddings in open-domain QA.",
+   "judged_by": "glm-5.2"
+  },
+  "21": {
+   "correct": true,
+   "reason": "The model answer correctly covers all three strategies: TDIUC's balanced yes/no split and normalized metrics, STEM-ECR's concept precedence order (METHOD > PROCESS > DATA > MATERIAL), and HAS-QA's negative sampling strategy for paragraphs without answers.",
+   "judged_by": "glm-5.2"
+  },
+  "22": {
+   "correct": true,
+   "reason": "The model answer correctly covers all three strategies: QUASP+ZERO's zero-shot entity-linking similarity approach, NER systems' memorization-driven performance drop on unseen entities, and dialogue safety models' iterative adversarial retraining.",
+   "judged_by": "glm-5.2"
+  },
+  "23": {
+   "correct": true,
+   "reason": "The model answer correctly covers all three impacts: multi-turn context easing human bypasses and shortening adversarial messages, social media genres lowering NER performance due to unseen entities and feature diversity, and world tracking being the leading cause of semantic parser failure.",
+   "judged_by": "glm-5.2"
+  },
+  "24": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both required feature sets: eGeMAPS and INTERSPEECH 2010 Paralinguistic Challenge (IS10), matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "25": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that HireNet uses GRUs (specifically bidirectional GRUs) and the other system uses Bi-LSTMs, matching the golden answer's required architectural distinctions.",
+   "judged_by": "glm-5.2"
+  },
+  "26": {
+   "correct": false,
+   "reason": "The model answer states Airy Rooms has 3 labels in its summary, but the golden answer specifies 5 labels (B-ASPECT, I-ASPECT, B-SENTIMENT, I-SENTIMENT, OTHER) for that dataset.",
+   "judged_by": "glm-5.2"
+  },
+  "27": {
+   "correct": true,
+   "reason": "All three parts match: non-English text is translated via Google Translate, subword tokenization uses auxiliary labels including X and Y (with extra context about A and Z for special tokens), and the Vietnamese NER error type for capitalized words is 'No annotation'.",
+   "judged_by": "glm-5.2"
+  },
+  "28": {
+   "correct": true,
+   "reason": "The model answer correctly covers all three studies: self-attention in HN-SA for topic spotting to boost keywords and reduce parameters, dual bidirectional LSTMs with adversarial training for crowd-annotation NER to capture annotator-generic features, and BERT's bidirectional Transformer attention f",
+   "judged_by": "glm-5.2"
+  },
+  "29": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three components: sigmoid cross-entropy loss with logits for the clinical trial study, cross-entropy losses optimized with AdaDelta for the MRC study, and LibSVM with a linear kernel for the sentiment analysis study.",
+   "judged_by": "glm-5.2"
+  },
+  "30": {
+   "correct": true,
+   "reason": "The model answer correctly identifies NMT as the method whose removal causes the most significant performance drop on GRAPHQUESTIONS and correctly states the 1.5 LAS point improvement of neural stacking over the augmented parsing model.",
+   "judged_by": "glm-5.2"
+  },
+  "31": {
+   "correct": true,
+   "reason": "The model answer correctly identifies beam search as the decoding strategy in the first document and b=5 as the beam-width in the second document, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "32": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all the challenges mentioned in the golden answer—contextual effects (carry-over, declination), low audio coverage/incorrect clustering/cross-speaker matching issues, and the sentence-level vs. summary-level ROUGE mismatch with redundancy—albeit ordered differen",
+   "judged_by": "glm-5.2"
+  },
+  "33": {
+   "correct": false,
+   "reason": "The model answer incorrectly reports 0.867 (instead of 0.896) for the RNN on English hate speech and 0.679 (instead of 0.677) for the Billion Word embedding on NER, thus not matching the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "34": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all four learning rates (0.25, 0.001, 0.01, and 2e-5) matching the golden answer exactly.",
+   "judged_by": "glm-5.2"
+  },
+  "35": {
+   "correct": true,
+   "reason": "The model answer correctly states both the KGR10 corpus has 4,015,569,051 tokens and the discharge summaries vocabulary is 26,454 unique tokens, and correctly notes the KGR10 figure is vastly larger.",
+   "judged_by": "glm-5.2"
+  },
+  "36": {
+   "correct": false,
+   "reason": "The model answer states EC1 achieved a Total F1-score of 91.08, but the golden answer specifies 91.23.",
+   "judged_by": "glm-5.2"
+  },
+  "37": {
+   "correct": false,
+   "reason": "The lowest value is 30% (0.30) from the cross-lingual morphological tagging study, not 0.35 from the gender bias study.",
+   "judged_by": "glm-5.2"
+  },
+  "38": {
+   "correct": true,
+   "reason": "The model answer identifies LSTM/BiLSTM as the shared recurrent architecture component across all four models, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "39": {
+   "correct": true,
+   "reason": "The model answer correctly identifies F1 as the metric and provides additional correct context about its definitions and uses across the mentioned studies.",
+   "judged_by": "glm-5.2"
+  },
+  "40": {
+   "correct": false,
+   "reason": "The model answer fails to mention the prediction of the correct word to complete semantic analogies, which is a required part of the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "41": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all the lexical databases, corpora, and embedding models listed in the golden answer, while providing additional correct context.",
+   "judged_by": "glm-5.2"
+  },
+  "42": {
+   "correct": true,
+   "reason": "The model answer covers all required parts: Document 1 uses MAP, translation balance, and precision/recall with a ~16% improvement over the NMT baseline, and Document 2 uses analogy accuracy via 3COSADD and 3COSMUL, outperforming existing Italian Word2Vec models in semantic and syntactic accuracy.",
+   "judged_by": "glm-5.2"
+  },
+  "43": {
+   "correct": true,
+   "reason": "The model answer correctly identifies back-transliteration as converting Romanized Hindi to standard Hindi script to address OOV problems, and back-translation as a training paradigm using a semantic parser and question generator to create pseudo-parallel question-program pairs, covering all require",
+   "judged_by": "glm-5.2"
+  },
+  "44": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that the first document involves fine-grained transfer between cybercrime forums (same task/language) while the second involves both domain and language transfer (English to German), matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "45": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both limitations: CAHAN overcomes HAN's isolated sentence encoding without context, and the hierarchical encoder overcomes linearized encoders' loss of row/entity distinction, while providing additional correct detail.",
+   "judged_by": "glm-5.2"
+  },
+  "46": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that CAHAN uses a context vector from surrounding sentences to guide word-level attention, and that the hierarchical data-to-text model uses a two-step attention mechanism attending first to entities and then to records.",
+   "judged_by": "glm-5.2"
+  },
+  "47": {
+   "correct": true,
+   "reason": "All four values match the golden answer: F1=0.793, perplexity=58.6, accuracy=78.4%, and 8 teams.",
+   "judged_by": "glm-5.2"
+  },
+  "48": {
+   "correct": true,
+   "reason": "The model answer covers all required metrics from the golden answer: 15% average error reduction, 93.48% in-domain chunking accuracy, 0.441 mean normalized information score, and 84.80% mean percent total agreement in the second round, plus additional correct context.",
+   "judged_by": "glm-5.2"
+  },
+  "49": {
+   "correct": true,
+   "reason": "Both key metrics match the golden answer (AUROC up to 94% for Logistic Regression; ~77.95-77.96% mean accuracy for the modified Naïve Bayesian classifier), with the negligible 0.01% difference attributable to rounding.",
+   "judged_by": "glm-5.2"
+  },
+  "50": {
+   "correct": false,
+   "reason": "The model answer omits the required criterion that verbs are ignored from the test set in the WSD study, which is explicitly part of the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "51": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all the primary datasets mentioned in the golden answer (TheGuardian.com, MS-COCO, VATEX, and TED talks/WIT3) while providing additional correct context about each document's evaluations.",
+   "judged_by": "glm-5.2"
+  },
+  "52": {
+   "correct": true,
+   "reason": "The model answer includes all four required tools (Penelope semantic frame extractor, fairseq-py, OpenNMT-py, and KyTea) along with additional correctly identified tools from the documents.",
+   "judged_by": "glm-5.2"
+  },
+  "53": {
+   "correct": true,
+   "reason": "All reported F1-scores and accuracy percentages match the golden answer exactly; the model answer only swaps the Document 2/3 numbering labels but correctly associates every score with its corresponding model and dataset.",
+   "judged_by": "glm-5.2"
+  },
+  "54": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all loss functions and optimization techniques mentioned in the golden answer across the three documents, including SIUM's Bayesian update, standard TensorFlow training, sparse categorical cross-entropy with Adam, cross-entropy loss for single/multi-task/pipelin",
+   "judged_by": "glm-5.2"
+  },
+  "55": {
+   "correct": true,
+   "reason": "The model answer correctly identifies and elaborates on the specific functions of all four components (Lexicon-Adversary Unit, Discriminator, de-bias algorithm, and conversion rates) matching the semantic meaning of the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "56": {
+   "correct": false,
+   "reason": "The model answer incorrectly swaps the metrics for Document 1 and Document 3, assigning machine translation metrics to Document 3 and word embedding/gender bias metrics to Document 1.",
+   "judged_by": "glm-5.2"
+  },
+  "57": {
+   "correct": true,
+   "reason": "All five requested metrics match the golden answer: 0.724, 64%, 36.2%, 84.11%, and 88.8%.",
+   "judged_by": "glm-5.2"
+  },
+  "58": {
+   "correct": false,
+   "reason": "The model answer states 117,000 Chinese words for the etymological graph, but the golden answer specifies 117,568, which is a different value rather than a valid rounding.",
+   "judged_by": "glm-5.2"
+  },
+  "59": {
+   "correct": true,
+   "reason": "The model answer covers all required parts: chatbots use an ensemble of DRL agents with DQN and 2-layer GRU, and GEC uses phrase-based SMT augmented with NNGLM and NNJM, with additional correct detail.",
+   "judged_by": "glm-5.2"
+  },
+  "60": {
+   "correct": true,
+   "reason": "The model answer correctly reports all three improvements: 21% on next sentence selection (Wikipedia), 9.5% on missing relation type prediction, and 40% error reduction on WikiMovies.",
+   "judged_by": "glm-5.2"
+  },
+  "61": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three datasets: English Wikipedia and English Google News for next sentence selection, Freebase enriched with Clueweb for missing relation type prediction, and WikiMovies for the retrieval-based QA system.",
+   "judged_by": "glm-5.2"
+  },
+  "62": {
+   "correct": true,
+   "reason": "The model answer correctly covers all required parts: keyword spotting uses tanh+sigmoid gated activations in dilated causal convolutions with residual connections, and the QA model uses sigmoid+tanh TreeLSTM gating over syntactic trees plus a ReLU discriminative block for adaptation.",
+   "judged_by": "glm-5.2"
+  },
+  "63": {
+   "correct": true,
+   "reason": "The model answer correctly states the 94% and 86% FRR reductions for keyword spotting versus the LSTM baseline, and accurately provides the jNet EM and F1 scores (68.73% and 77.39%) along with the baseline scores (68.00% and 77.36%).",
+   "judged_by": "glm-5.2"
+  },
+  "64": {
+   "correct": true,
+   "reason": "The model answer correctly reports both required values: 40% error reduction for the movie-based QA dataset and 179% accuracy improvement for GloVe-Small on the commonsense analogy dataset.",
+   "judged_by": "glm-5.2"
+  },
+  "65": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both required parts: 'Graph Comparison' for the analogy extraction step and 'anonymization' for the QA comprehension model technique.",
+   "judged_by": "glm-5.2"
+  },
+  "66": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three mechanisms: the GCN gated mechanism for filtering domain-dependent knowledge, the LCF/CDM mechanism for masking non-local context features, and the deterministic conversion tool with language-specific post-edits for mapping UD to UniMorph.",
+   "judged_by": "glm-5.2"
+  },
+  "67": {
+   "correct": true,
+   "reason": "The model answer includes all baselines mentioned in the golden answer (CNN, LSTM, LSTM+Attention for Study 1; ATAE-LSTM, BERT-BASE, BERT-SPC for Study 2; CSV lookup for Study 3) and provides additional correct context about other baselines compared in each study.",
+   "judged_by": "glm-5.2"
+  },
+  "68": {
+   "correct": true,
+   "reason": "All four required figures match the golden answer: 18 participants, 19,998 claims, 34,432 conversations, and the finding that users who discussed their pets gave significantly higher overall ratings.",
+   "judged_by": "glm-5.2"
+  },
+  "69": {
+   "correct": true,
+   "reason": "All four values match the golden answer exactly: 88.54%, .958, 66.1%, and 3.65.",
+   "judged_by": "glm-5.2"
+  },
+  "70": {
+   "correct": false,
+   "reason": "The model answer reports 95.4% accuracy for the spoken language identification 2D ConvNet, whereas the golden answer states 96.3%.",
+   "judged_by": "glm-5.2"
+  },
+  "71": {
+   "correct": false,
+   "reason": "The model answer reports 95.4% accuracy for the 2D ConvNet model, whereas the golden answer specifies 96.3% accuracy.",
+   "judged_by": "glm-5.2"
+  },
+  "72": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all four required components: the 16-topic STM model for UN General Debates, METEOR and smoothed BLEU for Text Simplification, the WiSeBE metric for Sentence Boundary Detection, and fastText for Indian Parliamentary Debate classification.",
+   "judged_by": "glm-5.2"
+  },
+  "73": {
+   "correct": false,
+   "reason": "The model answer fails to provide the specific METEOR correlation value of 0.36 ± 0.08 and incorrectly claims the paper does not report a single numeric coefficient.",
+   "judged_by": "glm-5.2"
+  },
+  "74": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all datasets for each paper: WN18RR, FB15k-237, and YAGO3-10 for HAKE; student responses, product/peer reviews, and DUC04 for ILP summarization; MDD and ARD for Gated Convolutional Networks; and SearchQA for ActiveQA.",
+   "judged_by": "glm-5.2"
+  },
+  "75": {
+   "correct": true,
+   "reason": "The model answer covers all key findings: Document 2's complementarity with 77.0% sum accuracy on conflicting sets and review-centric outperforming baselines, and Document 3's progressive translation in encoder layers (including embeddings) with shallow decoder layers (1-3) performing significantly ",
+   "judged_by": "glm-5.2"
+  },
+  "76": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both methods: Document 1's clustering features (Brown, Clark, Word2vec) from unlabeled corpora and Document 2's multi-stage strategy of NLI coarse-tuning plus multi-task learning on RACE, with additional correct detail.",
+   "judged_by": "glm-5.2"
+  },
+  "77": {
+   "correct": true,
+   "reason": "The model answer correctly states five distinct languages and four target datasets, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "78": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the deficiencies, solutions, and supporting evidence for both the encoder-decoder-reconstructor and multi-task learning architectures, matching all key points of the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "79": {
+   "correct": false,
+   "reason": "The model answer incorrectly states the monolingual Tamil corpus contains 569,772 sentences instead of the correct 567,772 sentences.",
+   "judged_by": "glm-5.2"
+  },
+  "80": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both required parts: the No Peepholes (NP) variant of the LSTM cell in the decoder, and the AWD-LSTM architecture with an embedding size of 400 and 1150 hidden activations per layer.",
+   "judged_by": "glm-5.2"
+  },
+  "81": {
+   "correct": false,
+   "reason": "The model answer omits the robustness to ASR errors for medication regimen extraction, which is a required part of the golden answer.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "82": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three models: optimized NMT (System 8) for BLEU 10.37, Creative-GAN for Transformer-XL perplexity 9.02, and the system using feature sets 234/01234 for Macro-F1 0.251.",
+   "judged_by": "glm-5.2"
+  },
+  "83": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three required components: NovoGrad as the optimizer, holistic regularisation as the regularization technique, and feature set 234/01234 as the feature set, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "84": {
+   "correct": true,
+   "reason": "The model answer correctly identifies IS10 as the acronym, 91.68 as the F1-score, and correctly determines that the NUS-vs-ABUS success-rate gap (3.4%) is closer to the AV improvement (2.66%) than the sarcasm detection improvement (3.7%).",
+   "judged_by": "glm-5.2"
+  },
+  "85": {
+   "correct": true,
+   "reason": "The model answer correctly identifies French and German as the two WIKIBIO languages absent from the 16 MULTEXT-East languages.",
+   "judged_by": "glm-5.2"
+  },
+  "86": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that the Fused Bifocal Attention Mechanism attends to fields (macro) and values (micro) in structured data, while geometric attention attends to relative spatial/geometric relationships (position and size) of detected objects, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "87": {
+   "correct": true,
+   "reason": "All required figures match the golden answer: Pearson 0.54, English NER F1 91.36, Spanish NER F1 84.16, and crowdsourced success rate 9.66% vs lab-based 96%.",
+   "judged_by": "glm-5.2"
+  },
+  "88": {
+   "correct": false,
+   "reason": "The model answer swaps the document numbers: it labels CRWIZ as Document 1 (should be Document 2), ixa-pipe-nerc as Document 2 (should be Document 3), and the neighborhood study as Document 3 (should be Document 1), misattributing each system to the wrong document.",
+   "judged_by": "glm-5.2"
+  },
+  "89": {
+   "correct": true,
+   "reason": "The model answer correctly reports all required metrics: 82.2% baseline accuracy, 80.15% at subjectivity 0.8, 0.98 AUC ROC for vocabulary-based controversy detection, and 96% accuracy for the conversational system SVM.",
+   "judged_by": "glm-5.2"
+  },
+  "90": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all required estimators/metrics from the golden answer (Spearman's rho, Fleiss' Kappa, MTLD, and the Webster-Kemp estimator) while providing additional correct context.",
+   "judged_by": "glm-5.2"
+  },
+  "91": {
+   "correct": true,
+   "reason": "All five reported scores match the golden answer exactly.",
+   "judged_by": "glm-5.2"
+  },
+  "92": {
+   "correct": false,
+   "reason": "The model answer omits the specific sizes for the IEMOCAP (12 hours, 10 speakers) and AMI (100 hours) datasets, as well as the 4,000 examples for the Chinese dialogue Task 1 dataset.",
+   "judged_by": "glm-5.2"
+  },
+  "93": {
+   "correct": true,
+   "reason": "The model answer correctly identifies Nesterov's accelerated gradient, Adamax, Adam, and AMSGrad for the respective documents, matching the golden answer while providing additional correct context.",
+   "judged_by": "glm-5.2"
+  },
+  "94": {
+   "correct": false,
+   "reason": "The model answer misses F1 and Mean Reciprocal Rank (MRR) for relation similarity, and F1-Rouge for machine translation.",
+   "judged_by": "glm-5.2"
+  },
+  "95": {
+   "correct": true,
+   "reason": "The model answer correctly identifies GloVe plus DepecheMood for the sentiment analysis methodology (with the exact 0.745 vs. 0.660 test scores) and Google News embeddings for the binomial ordering methodology (with 70%-85% accuracy as the best method), fully matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "96": {
+   "correct": true,
+   "reason": "The model answer correctly captures both required points: the sentiment analysis method masks the target company name as a fixed token during preprocessing, while the binomials study retains proper nouns and identifies the Proximity Principle where the entity the user identifies with tends to appear",
+   "judged_by": "glm-5.2"
+  },
+  "97": {
+   "correct": true,
+   "reason": "The model answer correctly reports the JWSD variance of 3.00 (low compared to other corpora) and the ScRNN background backoff WER of 6.9% (lowest among backoff variants), and correctly explains that both indicate superior performance relative to alternatives.",
+   "judged_by": "glm-5.2"
+  },
+  "98": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the BERT + Neutral backoff accuracy of 75.0% under the 1-character 'all' attack and the DeepSpeech-finetune-prototypical+metric F1 score of 0.51.",
+   "judged_by": "glm-5.2"
+  },
+  "99": {
+   "correct": false,
+   "reason": "The model answer completely omits Document 1's challenge (distinguishing censored from uncensored posts via linguistic features like LIWC, CRIE, sentiment, semantic features, and readability) and mischaracterizes Document 3 as an image-editing paper rather than addressing natural language expression",
+   "judged_by": "glm-5.2"
+  },
+  "100": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all primary metrics and best performance scores (Accuracy 88.50%, WER 2.84%, IoU 50.09%, Consistency 0.849) with matching datasets, while providing additional correct context.",
+   "judged_by": "glm-5.2"
+  },
+  "101": {
+   "correct": true,
+   "reason": "The model answer correctly reports both SVM accuracy rates (97.2% and 94.05%) and correctly states that the standard Transformer's perplexity of 72.66 is higher than the GVT's perplexity of 19.71 on the MojiTalk dataset.",
+   "judged_by": "glm-5.2"
+  },
+  "102": {
+   "correct": false,
+   "reason": "The model answer only covers the two proprietary legal datasets and omits the stylometry dataset (48 novels), EMPATHETICDIALOGUES (~25,000 conversations), Twitter dataset (1.5 million conversations), and DailyDialog dataset (13,118 dialogs) required by the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "103": {
+   "correct": false,
+   "reason": "The model answer covers the Document 1 variants and Document 2's three generation models, but omits the interaction modes (Diversity only, Storyline only, Story only, All, Turn-taking) required by the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "104": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three corpora: the Parallel Bible Corpus, English Wikipedia, and the BABEL corpus, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "105": {
+   "correct": false,
+   "reason": "The model answer incorrectly describes the handling of citation markers for citation intent classification as being used as a signal, whereas the golden answer states they are removed to prevent artificial detection.",
+   "judged_by": "deepseek/deepseek-v4-flash"
+  },
+  "106": {
+   "correct": false,
+   "reason": "The model answer fails to report the 15% increase for multiword expressions and the 13.3% absolute increase in F1 for structural scaffolds, explicitly stating it lacks the data for the latter.",
+   "judged_by": "glm-5.2"
+  },
+  "107": {
+   "correct": true,
+   "reason": "The model answer correctly states 24 latent states for the syntactic layer and 1,000 for the semantic layer, and correctly identifies the two speaker roles as Anchors and Punctual speakers.",
+   "judged_by": "glm-5.2"
+  },
+  "108": {
+   "correct": true,
+   "reason": "The model answer correctly identifies PPDB as the highest average F1 method and women as the gender with significantly higher average WER.",
+   "judged_by": "glm-5.2"
+  },
+  "109": {
+   "correct": true,
+   "reason": "All four parts match the golden answer: LRP zeroes gate relevance and assigns to source neuron, EGL outperforms random sampling, baseline uses sentence length, and BERT-LARGE best sequence length is 100.",
+   "judged_by": "glm-5.2"
+  },
+  "110": {
+   "correct": true,
+   "reason": "All four parts match the golden answer: hidden layer size 60, 18 propaganda techniques, EGL measures informativeness by expected gradient norm/length, and 82.9% validation accuracy.",
+   "judged_by": "glm-5.2"
+  },
+  "111": {
+   "correct": true,
+   "reason": "The model answer covers all four key augmentations from the golden answer: GAN with discriminator for pseudo-source naturalization, copy-marked setup, context conditioning on restaurant metadata, and modified beam search with log-probability penalties to promote diversity and reduce generic output.",
+   "judged_by": "glm-5.2"
+  },
+  "112": {
+   "correct": false,
+   "reason": "The model answer covers the back-translation cost advantage and the 90% training time reduction, but omits two required parts from the golden answer: the greedy beam search avoiding linear time cost of additional beams, and the dataset curation hybrid pipeline reducing human verification time from 4",
+   "judged_by": "glm-5.2"
+  },
+  "113": {
+   "correct": true,
+   "reason": "The model answer correctly covers all four required techniques: character-level embeddings with CNNs for SQuAD, token replacement for technical terms in patent translation, Arabic letter normalization and letter repetition normalization for offensive language detection, and Brown cluster ID prefixes",
+   "judged_by": "glm-5.2"
+  },
+  "114": {
+   "correct": false,
+   "reason": "The model answer fails to mention that the machine translation systems were tested on the tst2015 and tst2016 sets, which is a required part of the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "115": {
+   "correct": false,
+   "reason": "The model answer misses the cognitive concept graph for conceptualization, Masked Language Modeling in BERT, and recurrence in Transformer-XL, which are required parts of the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "116": {
+   "correct": true,
+   "reason": "The model answer correctly reports all three quantitative gains from the golden answer: ~10% absolute gain on the Rare Word Similarity dataset, 48.79% joint goal accuracy on MultiWoZ, and a 9.68% attraction score improvement, despite presenting them in a different order with additional context.",
+   "judged_by": "glm-5.2"
+  },
+  "117": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all the pre-existing models and architectures for each of the three documents, just listing them in a different order while explicitly matching them to their respective documents.",
+   "judged_by": "glm-5.2"
+  },
+  "118": {
+   "correct": false,
+   "reason": "The model answer gives 0.46% for the LAS improvement, but the golden answer requires 0.36%.",
+   "judged_by": "glm-5.2"
+  },
+  "119": {
+   "correct": true,
+   "reason": "The model answer covers all metrics from the golden answer (BLEU, F1-score, intent accuracy, Spearman's rho, accuracy for analogies and downstream tasks, perplexity, MRR, F1-score) and adds extra correct context like nearest-neighbor analysis without contradicting the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "120": {
+   "correct": true,
+   "reason": "All five required algorithms/models are correctly identified: TextRank, BiLSTM-CRF, linear SVM, Wordscore/Wordfish, and iterative TS-ASR with maximization, with extra contextual details that do not conflict with the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "121": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all five data sources: KGR10 corpus for Polish word embeddings, NLI-PT dataset for Portuguese NLI, Dáil Éireann parliamentary speeches for Irish analysis, CSJ for Japanese speech recognition, and Wikipedia documents for document structuring experiments.",
+   "judged_by": "glm-5.2"
+  },
+  "122": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both Amazon Mechanical Turk (MTurk) and Shuguang Hospital Affiliated to Shanghai University of Traditional Chinese Medicine as the sources of human-labeled data.",
+   "judged_by": "glm-5.2"
+  },
+  "123": {
+   "correct": true,
+   "reason": "The model answer correctly identifies both required models: MASC (Masked Attention for Spatial Convolutions) for localization and BiLSTM-CRF for segmentation.",
+   "judged_by": "glm-5.2"
+  },
+  "124": {
+   "correct": true,
+   "reason": "The model answer correctly covers all three specific improvements: XLNet UAS of 96.97 for dependency parsing, F1 of 0.36 and AUC of 0.66 for Twitter stance detection, and 5% relative WER improvement on Switchboard for speech recognition.",
+   "judged_by": "glm-5.2"
+  },
+  "125": {
+   "correct": true,
+   "reason": "The model answer correctly captures all three distinctions: parsing uses global one-shot arc scoring for sentence-wide context, stance detection relies on local n-gram features without conversational context, and speech recognition fuses cross-utterance conversational-context embeddings via a gated ",
+   "judged_by": "glm-5.2"
+  },
+  "126": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the 87.4 percentage point difference between the 96.4% human agreement and the 9% MAP improvement.",
+   "judged_by": "glm-5.2"
+  },
+  "127": {
+   "correct": true,
+   "reason": "The model answer correctly calculates the difference as 2 (67 paradigms in BLiMP minus 65 standard queries in the Persian corpus), matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "128": {
+   "correct": true,
+   "reason": "The model answer correctly identifies 85.125% as the greatest value among the five options, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "129": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the smallest value as 0.140, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "130": {
+   "correct": false,
+   "reason": "The model answer contradicts the golden answer by stating the image-captioning model uses 'no attention,' while the golden answer explicitly states attention mechanisms are utilized to focus on specific parts of the image.",
+   "judged_by": "glm-5.2"
+  },
+  "131": {
+   "correct": true,
+   "reason": "The model answer correctly captures both parts: poor correlation of automatic metrics (BLEU, perplexity) with human judgment in dialogue generation, and better correlation of CIDEr compared to BLEU and METEOR in image captioning.",
+   "judged_by": "glm-5.2"
+  },
+  "132": {
+   "correct": true,
+   "reason": "All five quantitative results match the golden answer: DQA F1=79.5%, SCIGEN BLEU=9.92, SlugBot 8:17 minutes, travel embeddings Pseudo R-squared=0.326, and Chinese word segmentation F1=97.6 (MSR) and 95.5 (PKU).",
+   "judged_by": "glm-5.2"
+  },
+  "133": {
+   "correct": false,
+   "reason": "The model answer only covers three of the five systems mentioned in the golden answer, omitting the visual question answering system (DQA with iterative diagrams) and the open-domain dialogue system (hybrid NLG combining templates and sentence selection).",
+   "judged_by": "glm-5.2"
+  },
+  "134": {
+   "correct": false,
+   "reason": "The model answer misses the specific variance reduction techniques for Document 2 (input-dependent control variates/self-critical training baseline and gradient normalization) mentioned in the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "135": {
+   "correct": false,
+   "reason": "The model answer swaps Documents 3 and 4: it assigns the Gaussian-masked Directional Transformer (word segmentation) to Document 3 and the social media feature extraction to Document 4, which is the reverse of the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "136": {
+   "correct": true,
+   "reason": "The model answer correctly identifies all three evaluation resources: the modified GridWorld environment, the Switchboard and LORELEI speech corpora, and the five classroom discussion transcripts (including Death of a Salesman).",
+   "judged_by": "glm-5.2"
+  },
+  "137": {
+   "correct": true,
+   "reason": "The model answer matches the golden answer exactly: 20 participants, 1 expert linguist, 3 annotators, and 2 annotators respectively.",
+   "judged_by": "glm-5.2"
+  },
+  "138": {
+   "correct": true,
+   "reason": "The model answer correctly states that removing the Master node hurts MPAD across all datasets and that in BiSET, T2A gate removal causes a large decline while A2T gate removal causes only a small decline, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "139": {
+   "correct": true,
+   "reason": "The model answer correctly identifies WiSeBE (Window-based Sentence Boundary Evaluation) as the metric, matching the golden answer exactly, and provides additional correct context supporting the reasoning.",
+   "judged_by": "glm-5.2"
+  },
+  "140": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the endangered Bantu C25 language as Mboshi, matching the golden answer.",
+   "judged_by": "glm-5.2"
+  },
+  "141": {
+   "correct": true,
+   "reason": "The model answer correctly identifies the marginal gains (including the +0.68 BLEU example), contrasts with the substantial improvements in Documents 1 and 2, and describes the PCA analysis showing visual embeddings are dominated by common dimensions and lack discriminativeness for token-level predi",
+   "judged_by": "glm-5.2"
+  },
+  "142": {
+   "correct": true,
+   "reason": "The model answer correctly identifies that Documents 1 and 2 fix text artifacts via data editing (back-translation) and objective modification (prior loss), while Document 3 adds a visual modality through fusion, and it accurately explains the limited success as due to visual embeddings being domina",
+   "judged_by": "glm-5.2"
+  }
+ }
+}

@@ -41,3 +41,11 @@ temp/
 
 # Git transient files
 .git/index.lock
+
+# CAE comparison campaign — local artifacts
+dataset_spec.bin*
+cas_corpus/
+data
+__pycache__/
+runs/smoke*
+runs/*_logs/

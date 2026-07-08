@@ -22,7 +22,7 @@ def run_agent(
     user_question: str,
     logger: JsonlLogger,
     max_rounds: int = 12,
-    temperature: float = 0.0,
+    temperature: Optional[float] = 0.0,
     api_key: Optional[str] = None,
     default_headers: Optional[Dict[str, str]] = None,
     enable_multimodal: bool = False,
@@ -86,10 +86,13 @@ def run_agent(
             "messages": messages,
             "tools": tools,
             "tool_choice": "auto",
-            "temperature": temperature,
             "stream": False,
-            "include_reasoning": bool(enable_reasoning),
         }
+        # aiberm's anthropic channel rejects `temperature`; pass None to omit.
+        # `include_reasoning` is OpenRouter-specific and never sent here (the
+        # reasoning wording in the system prompt is kept unchanged).
+        if temperature is not None:
+            req_payload["temperature"] = temperature
 
         logger.log("llm_request", round=round_id, base_url=base_url, context_delta_preview=_preview_messages(messages[prev_msg_count:]))
         prev_msg_count = len(messages)
